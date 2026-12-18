@@ -5,7 +5,21 @@ public class PlayerMovement : MonoBehaviour
     [Header("Movement Settings :")]
     [SerializeField] private float moveSpeed = 5f;
     [SerializeField] private float jumpForce = 5f;
+    [SerializeField] private float jumpBufferTime = 0.1f;
+    [SerializeField] private float coyoteTime = 0.1f;
+    [SerializeField] private float jumpCooldown = 0.2f;
     private bool isGrounded = false;
+    private float jumpBufferCounter = 0f;
+    private float coyoteTimer = 0f;
+    private float jumpCooldownTimer = 0f;
+
+    [Header("Wall Jump Settings :")]
+    [SerializeField] private float wallJumpHorizontalForce = 5f;
+    [SerializeField] private float wallJumpControlLockDuration = 0.2f;
+    [SerializeField] private float wallSlideSpeed = 2f;
+    private float wallJumpDirection;
+    private float wallJumpControlLockTimer;
+    private bool isTouchingWall = false;
 
     [SerializeField] private AudioSource jumpSound;
 
@@ -32,7 +46,9 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        UpdateJumpTimers();
         PlayerInput();
+        Jump();
     }
 
     private void FixedUpdate()
@@ -46,21 +62,68 @@ public class PlayerMovement : MonoBehaviour
         movement.y = inputActions.Movement.Move.ReadValue<Vector2>().y;
         if (inputActions.Movement.Jump.triggered)
         {
-            Jump();
+            jumpBufferCounter = jumpBufferTime;
         }
     }
 
     private void MovePlayer()
     {
-        rb.linearVelocity = new Vector2(movement.x * moveSpeed, rb.linearVelocity.y);
+        if (wallJumpControlLockTimer > 0f)
+        {
+            wallJumpControlLockTimer -= Time.fixedDeltaTime;
+            return;
+        }
+
+        float verticalVelocity = rb.linearVelocity.y;
+        if (isTouchingWall && !isGrounded && verticalVelocity < -wallSlideSpeed)
+        {
+            verticalVelocity = -wallSlideSpeed;
+        }
+
+        float horizontalVelocity = movement.x * moveSpeed;
+        if (isTouchingWall && movement.x * wallJumpDirection < 0f)
+        {
+            horizontalVelocity = 0f;
+        }
+
+        rb.linearVelocity = new Vector2(horizontalVelocity, verticalVelocity);
     }
 
     private void Jump()
     {
-        if (IsGrounded())
+        if (jumpBufferCounter <= 0f)
         {
+            return;
+        }
+
+        if (IsGrounded() || coyoteTimer > 0f)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
             rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+            jumpBufferCounter = 0f;
+            coyoteTimer = 0f;
             jumpSound.Play();
+        }
+        else if (isTouchingWall)
+        {
+            rb.linearVelocity = new Vector2(wallJumpDirection * wallJumpHorizontalForce, jumpForce);
+            isTouchingWall = false;
+            wallJumpControlLockTimer = wallJumpControlLockDuration;
+            jumpBufferCounter = 0f;
+            jumpSound.Play();
+        }
+    }
+
+    private void UpdateJumpTimers()
+    {
+        if (jumpBufferCounter > 0f)
+        {
+            jumpBufferCounter -= Time.deltaTime;
+        }
+
+        if (coyoteTimer > 0f)
+        {
+            coyoteTimer -= Time.deltaTime;
         }
     }
 
@@ -71,9 +134,31 @@ public class PlayerMovement : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Ground"))
+        UpdateCollisionContacts(collision);
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        UpdateCollisionContacts(collision);
+    }
+
+    private void UpdateCollisionContacts(Collision2D collision)
+    {
+        bool isGround = collision.gameObject.CompareTag("Ground");
+        for (int i = 0; i < collision.contactCount; i++)
         {
-            isGrounded = true;
+            Vector2 normal = collision.GetContact(i).normal;
+            if (isGround && normal.y > 0.5f)
+            {
+                isGrounded = true;
+                coyoteTimer = coyoteTime;
+            }
+
+            if (Mathf.Abs(normal.x) > 0.5f)
+            {
+                isTouchingWall = true;
+                wallJumpDirection = Mathf.Sign(normal.x);
+            }
         }
     }
 
@@ -82,6 +167,9 @@ public class PlayerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             isGrounded = false;
+            coyoteTimer = coyoteTime;
         }
+
+        isTouchingWall = false;
     }
 }
