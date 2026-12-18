@@ -23,6 +23,8 @@ public class PlayerMovement : MonoBehaviour
 
     [SerializeField] private AudioSource jumpSound;
 
+    [SerializeField] private Animator animator;
+
     private Rigidbody2D rb;
     private Vector2 movement;
     private InputSystem_Actions inputActions;
@@ -69,10 +71,12 @@ public class PlayerMovement : MonoBehaviour
         {
             playerSprite.flipX = false;
         }
-        if (movement.x < 0f)
+        else if (movement.x < 0f)
         {
             playerSprite.flipX = true;
         }
+
+        animator.SetBool("isRunning", Mathf.Abs(movement.x) > 0f);
     }
 
     private void MovePlayer()
