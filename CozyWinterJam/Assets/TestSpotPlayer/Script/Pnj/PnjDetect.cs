@@ -10,7 +10,7 @@ public class PnjDetect : MonoBehaviour
     [SerializeField] private AudioSource surprise;
     [SerializeField] private Animator animator;
     [SerializeField]
-     private SpriteRenderer PnjSprite;
+    public SpriteRenderer PnjSprite;
     bool Reloaded = true;   
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

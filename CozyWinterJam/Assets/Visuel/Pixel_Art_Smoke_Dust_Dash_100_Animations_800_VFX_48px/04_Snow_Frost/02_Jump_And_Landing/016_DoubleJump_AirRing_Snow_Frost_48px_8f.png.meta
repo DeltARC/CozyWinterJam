@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: c182253c67a1d8f459d372bb572d8e4a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7515532799622341253
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_0
+  - first:
+      213: -448701481604991746
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_1
+  - first:
+      213: -2404629681045715478
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_2
+  - first:
+      213: -7953610909836988277
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_3
+  - first:
+      213: -8317615534624573572
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_4
+  - first:
+      213: -7260531538224674960
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_5
+  - first:
+      213: -1641681328382696592
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_6
+  - first:
+      213: -2600535950044242828
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_7
+  - first:
+      213: -5163381783933938992
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_8
+  - first:
+      213: 434457589666162434
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_9
+  - first:
+      213: -3679331320368361163
+    second: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 14
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d96bcdcb673b790800000000000000
+      internalID: -7515532799622341253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 12
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef43eba3164e5c9f0800000000000000
+      internalID: -448701481604991746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 11
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5c8ec9b0a01aed0800000000000000
+      internalID: -2404629681045715478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_3
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 12
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80be7d74091f9190800000000000000
+      internalID: -7953610909836988277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_4
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 12
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c777e686db4e19c80800000000000000
+      internalID: -8317615534624573572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_5
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 11
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077099fa8096d3b90800000000000000
+      internalID: -7260531538224674960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_6
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 11
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073ab53a7839739e0800000000000000
+      internalID: -1641681328382696592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_7
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cdaf7e45a09ebd0800000000000000
+      internalID: -2600535950044242828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_8
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 15
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d215e0df9bf758b0800000000000000
+      internalID: -5163381783933938992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207260e30e0870600800000000000000
+      internalID: 434457589666162434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016_DoubleJump_AirRing_Snow_Frost_48px_8f_10
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531997678a360fcc0800000000000000
+      internalID: -3679331320368361163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_0: -7515532799622341253
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_1: -448701481604991746
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_10: -3679331320368361163
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_2: -2404629681045715478
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_3: -7953610909836988277
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_4: -8317615534624573572
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_5: -7260531538224674960
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_6: -1641681328382696592
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_7: -2600535950044242828
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_8: -5163381783933938992
+      016_DoubleJump_AirRing_Snow_Frost_48px_8f_9: 434457589666162434
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
