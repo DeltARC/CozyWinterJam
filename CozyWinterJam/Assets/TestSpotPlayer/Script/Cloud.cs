@@ -20,37 +20,44 @@ public class Cloud : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.GetComponent<PlayerMovement>())
+        if (collision.gameObject.GetComponent<PlayerRespawn>())
         {
            StartCoroutine(Disappear());
-        }
+        }   
     }
 
     private IEnumerator Disappear()
     {
         float timer = 0f;
+        Color color = sprite.color;
 
         while (timer < disappearTime)
         {
-            float interval = Mathf.Lerp(0.3f, 0.1f, timer / disappearTime);
+            float speed = Mathf.Lerp(5f, 20f, timer / disappearTime);
 
-            sprite.enabled = !sprite.enabled;
+            color.a = Mathf.Lerp(0.2f, 1f,(Mathf.Sin(timer * speed) + 1f) / 2f);
 
-            yield return new WaitForSeconds(interval);
+            sprite.color = color;
 
-            timer += interval;
+            timer += Time.deltaTime;
+            yield return null;
         }
 
         sprite.enabled = false;
         GetComponent<Collider2D>().enabled = false;
+
         StartCoroutine(Respawn());
     }
 
     IEnumerator Respawn()
     {
         yield return new WaitForSeconds(3f);
+
+        Color color = sprite.color;
+        color.a = 1f;
+        sprite.color = color;
+
         sprite.enabled = true;
         GetComponent<Collider2D>().enabled = true;
-        gameObject.SetActive(true);
     }
 }
