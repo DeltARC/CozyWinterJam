@@ -4,6 +4,7 @@ using UnityEngine;
 public class DetectPlayerSpot : MonoBehaviour
 {
     [SerializeField] PnjDetect Pnj;
+    [SerializeField] PlayerMovement playerMovement;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PnjDetect : MonoBehaviour
 {
-    [SerializeField] private GameObject message;
+    [SerializeField] public GameObject message;
     public bool playerDetected = false;
     [SerializeField] private GameObject player;
     [SerializeField] private PlayerRespawn playerRespawn;

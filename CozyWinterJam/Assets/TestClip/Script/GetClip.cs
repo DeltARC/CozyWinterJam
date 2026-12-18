@@ -1,17 +1,35 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
-using System.Collections.Generic;
 
 public class GetClip : MonoBehaviour
 {
-    bool InTrigger = false;
     [SerializeField] GameObject cable;
-    bool IHaveClip = false;
+    public bool IHaveClip = false;
     [SerializeField] GameObject StreetLamp;
     [SerializeField] List<GameObject> StreetRamp;
+    private InputSystem_Actions inputActions;
+    private GameObject currentObject;
 
+    
+
+    private void Awake()
+    {
+        inputActions = new InputSystem_Actions();
+    }
+
+    private void OnEnable()
+    {
+        inputActions.Enable();
+    }
+
+    private void OnDisable()
+    {
+        inputActions.Disable();
+    }
     void Start()
     {
        
@@ -21,41 +39,43 @@ public class GetClip : MonoBehaviour
     void Update()
     {
         cable.GetComponent<LineRenderer>().SetPosition(0, transform.position);
-        if (InTrigger == true)
-        {
-            
-            
-        }
-        
+        cable.GetComponent<LineRenderer>()
+        .SetPosition(0, transform.position);
+
+     
+            if (IHaveClip && inputActions.Movement.Interact.WasPressedThisFrame())
+            {
+                if (StreetRamp.Contains(currentObject.gameObject))
+                {
+                    TurnOnStreetLamp();
+                    currentObject.GetComponent<SpriteRenderer>().color = Color.yellow;
+                    StreetRamp.Remove(currentObject.gameObject);
+
+                }
+                else
+                {
+                    cable.SetActive(true);
+                    cable.GetComponent<LineRenderer>().SetPosition(1, currentObject.transform.position);
+                }
+            }
+            else if (currentObject != null && inputActions.Movement.Interact.WasPressedThisFrame())
+            {
+                cable.SetActive(true);
+                cable.GetComponent<LineRenderer>().SetPosition(1, currentObject.transform.position);
+                IHaveClip = true;
+            }
+
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.GetComponent<CanClip>())
         {
-            if(IHaveClip == true)
+            if (collision.gameObject.GetComponent<CanClip>())
             {
-                if (StreetRamp.Contains(collision.gameObject))
-                {
-                    TurnOnStreetLamp();
-                    collision.gameObject.GetComponent<SpriteRenderer>().color = Color.yellow;
-                    StreetRamp.Remove(collision.gameObject);
-
-                }
-                else
-                {
-                    cable.SetActive(true);
-                    cable.GetComponent<LineRenderer>().SetPosition(1, collision.transform.position);
-                    InTrigger = true;
-                }
-            }   
-            else
-            {
-                cable.SetActive(true);
-                cable.GetComponent<LineRenderer>().SetPosition(1, collision.transform.position);
-                InTrigger = true;
-                IHaveClip = true;
+                currentObject = collision.gameObject;
             }
+            
 
         }
     }
@@ -64,14 +84,17 @@ public class GetClip : MonoBehaviour
     {
         if (collision.gameObject.GetComponent<CanClip>())
         {
-            InTrigger = false;
+            if (collision.gameObject == currentObject)
+            {
+                currentObject = null;
+            }
+
             
         }
     }
 
     void TurnOnStreetLamp()
     {
-        Debug.Log("TurnOnStreetLamp");
         cable.SetActive(false);
         IHaveClip = false;
 

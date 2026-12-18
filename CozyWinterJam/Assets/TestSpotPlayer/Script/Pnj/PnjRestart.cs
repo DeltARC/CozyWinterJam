@@ -4,12 +4,13 @@ public class PnjRestart : MonoBehaviour
 {
     [SerializeField] PlayerRespawn playerRespawn;
     [SerializeField] PnjDetect pnjDetect;
-    [SerializeField] private GameObject message;
-    Vector2 initialPosition;
+    [SerializeField] public GameObject message;
+
+    private PnjRestart[] pnjs;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        initialPosition = transform.position;
+        pnjs = FindObjectsByType<PnjRestart>(FindObjectsSortMode.None);
     }
 
     // Update is called once per frame
@@ -20,8 +21,10 @@ public class PnjRestart : MonoBehaviour
 
     public void RespawnPnj()
     {
-        transform.position = initialPosition;
-        pnjDetect.playerDetected = false;
-        message.SetActive(false);
+        foreach (var pnj in pnjs)
+        {
+            pnj.GetComponent<PnjDetect>().playerDetected = false;
+            pnj.GetComponent<PnjDetect>().message.SetActive(false);
+        }
     }
 }
