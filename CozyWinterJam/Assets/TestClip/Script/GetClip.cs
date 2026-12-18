@@ -18,6 +18,8 @@ public class GetClip : MonoBehaviour
     private GameObject currentObject;
     int rotationSpeed = 100;
     private GameObject startObject;
+    [SerializeField] AudioSource clipSound;
+    [SerializeField] AudioSource StarSound;
 
 
 
@@ -55,12 +57,15 @@ public class GetClip : MonoBehaviour
                     currentObject.GetComponent<SpriteRenderer>().sprite = stars;
                     currentObject.GetComponent<SpriteRenderer>().material = starMaterial;
                     StreetRamp.Remove(currentObject.gameObject);
+                    clipSound.Play();
+                    StarSound.Play();
 
-                }
+            }
                 else
                 {
                     cable.SetActive(true);
                     cable.GetComponent<LineRenderer>().SetPosition(1, currentObject.transform.position);
+                    clipSound.Play();
                 }
             }
             else if (currentObject != null && inputActions.Movement.Interact.WasPressedThisFrame())
@@ -69,6 +74,7 @@ public class GetClip : MonoBehaviour
                 cable.SetActive(true);
                 cable.GetComponent<LineRenderer>().SetPosition(1, currentObject.transform.position);
                 IHaveClip = true;
+                clipSound.Play();
             }
 
     }
