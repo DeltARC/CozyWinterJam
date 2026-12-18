@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -10,11 +11,15 @@ public class GetClip : MonoBehaviour
     [SerializeField] GameObject cable;
     public bool IHaveClip = false;
     [SerializeField] GameObject StreetLamp;
+    [SerializeField] Sprite stars;
+    [SerializeField] Material starMaterial;
     [SerializeField] List<GameObject> StreetRamp;
     private InputSystem_Actions inputActions;
     private GameObject currentObject;
+    int rotationSpeed = 100;
 
-    
+
+
 
     private void Awake()
     {
@@ -48,7 +53,8 @@ public class GetClip : MonoBehaviour
                 if (StreetRamp.Contains(currentObject.gameObject))
                 {
                     TurnOnStreetLamp();
-                    currentObject.GetComponent<SpriteRenderer>().color = Color.yellow;
+                    currentObject.GetComponent<SpriteRenderer>().sprite = stars;
+                    currentObject.GetComponent<SpriteRenderer>().material = starMaterial;
                     StreetRamp.Remove(currentObject.gameObject);
 
                 }
@@ -95,11 +101,51 @@ public class GetClip : MonoBehaviour
 
     void TurnOnStreetLamp()
     {
-        cable.SetActive(false);
+        StartCoroutine(TurnOnStreetLampCoroutine());
         IHaveClip = false;
-
-
+        cable.SetActive(false);
     }
 
+    IEnumerator TurnOnStreetLampCoroutine()
+    {
+        GameObject star = currentObject;
 
+        yield return CompleteAnimation(star);
+
+        float time = 0f;
+
+        while (time < 5f)
+        {
+            star.transform.Rotate(0, rotationSpeed * Time.deltaTime, 0);
+
+            time += Time.deltaTime;
+
+            yield return null;
+        }
+    }
+
+    IEnumerator CompleteAnimation(GameObject star)
+    {
+        Vector3 initialScale = star.transform.localScale;
+
+        float time = 0f;
+        float duration = 0.5f;
+
+        while (time < duration)
+        {
+            time += Time.deltaTime;
+
+            float t = Mathf.Clamp01(time / duration);
+
+            float scale = 1f + Mathf.Sin(t * Mathf.PI * 2f)
+                * 0.5f * (1f - t);
+
+            star.transform.localScale = initialScale * scale;
+
+            yield return null;
+        }
+
+        star.transform.localScale = initialScale;
+    }
 }
+
