@@ -9,7 +9,9 @@ public class PnjDetect : MonoBehaviour
     [SerializeField] private PlayerRespawn playerRespawn;
     [SerializeField] private AudioSource surprise;
     [SerializeField] private Animator animator;
-    bool Reloaded = true;
+    [SerializeField]
+     private SpriteRenderer PnjSprite;
+    bool Reloaded = true;   
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,6 +28,17 @@ public class PnjDetect : MonoBehaviour
     { 
         if(Reloaded == true)
         {
+            if (player.transform.position.x - transform.position.x < 0)
+            {
+                PnjSprite.flipX = true;
+            }
+            else
+                        
+            {
+                PnjSprite.flipX = false;
+            }
+                        
+
             playerDetected = true;
             message.SetActive(true);
             surprise.Play();

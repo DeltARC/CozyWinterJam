@@ -21,6 +21,7 @@ public class GetClip : MonoBehaviour
     private GameObject startObject;
     [SerializeField] AudioSource clipSound;
     [SerializeField] AudioSource StarSound;
+    [SerializeField] GameObject PereNoel;
 
 
 
@@ -60,6 +61,7 @@ public class GetClip : MonoBehaviour
                     StreetRamp.Remove(currentObject.gameObject);
                     clipSound.Play();
                     StarSound.Play();
+                    PereNoel.SetActive(true);
 
             }
                 else
