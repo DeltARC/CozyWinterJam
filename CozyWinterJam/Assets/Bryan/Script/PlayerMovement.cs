@@ -26,6 +26,7 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
     private Vector2 movement;
     private InputSystem_Actions inputActions;
+    [SerializeField] private SpriteRenderer playerSprite;
 
     private void Awake()
     {
@@ -63,6 +64,14 @@ public class PlayerMovement : MonoBehaviour
         if (inputActions.Movement.Jump.triggered)
         {
             jumpBufferCounter = jumpBufferTime;
+        }
+        if (movement.x > 0f)
+        {
+            playerSprite.flipX = false;
+        }
+        if (movement.x < 0f)
+        {
+            playerSprite.flipX = true;
         }
     }
 

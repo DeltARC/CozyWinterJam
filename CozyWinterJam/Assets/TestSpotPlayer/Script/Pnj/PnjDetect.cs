@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class PnjDetect : MonoBehaviour
@@ -6,6 +7,8 @@ public class PnjDetect : MonoBehaviour
     public bool playerDetected = false;
     [SerializeField] private GameObject player;
     [SerializeField] private PlayerRespawn playerRespawn;
+    [SerializeField] private AudioSource surprise;
+    bool Reloaded = true;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,10 +22,21 @@ public class PnjDetect : MonoBehaviour
     }
 
     public void PnjDetectPlayer()
-    {
-        message.SetActive(true);
-        playerDetected = true;
-        playerRespawn.Respawn();
+    { 
+        if(Reloaded == true)
+        {
+            playerDetected = true;
+            message.SetActive(true);
+            surprise.Play();
+            playerRespawn.Respawn();
+            Reloaded = false;
+            StartCoroutine(Reload());
+        }
+    }
 
+    IEnumerator Reload()
+    {
+        yield return new WaitForSeconds(2f);
+        Reloaded = true;
     }
 }

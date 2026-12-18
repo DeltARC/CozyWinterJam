@@ -17,6 +17,7 @@ public class GetClip : MonoBehaviour
     private InputSystem_Actions inputActions;
     private GameObject currentObject;
     int rotationSpeed = 100;
+    private GameObject startObject;
 
 
 
@@ -44,13 +45,11 @@ public class GetClip : MonoBehaviour
     void Update()
     {
         cable.GetComponent<LineRenderer>().SetPosition(0, transform.position);
-        cable.GetComponent<LineRenderer>()
-        .SetPosition(0, transform.position);
 
      
             if (IHaveClip && inputActions.Movement.Interact.WasPressedThisFrame())
             {
-                if (StreetRamp.Contains(currentObject.gameObject))
+               if (currentObject != null && StreetRamp.Contains(currentObject) && currentObject != startObject)
                 {
                     TurnOnStreetLamp();
                     currentObject.GetComponent<SpriteRenderer>().sprite = stars;
@@ -66,6 +65,7 @@ public class GetClip : MonoBehaviour
             }
             else if (currentObject != null && inputActions.Movement.Interact.WasPressedThisFrame())
             {
+                startObject = currentObject;
                 cable.SetActive(true);
                 cable.GetComponent<LineRenderer>().SetPosition(1, currentObject.transform.position);
                 IHaveClip = true;

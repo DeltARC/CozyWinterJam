@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class CheckPoint : MonoBehaviour
 {
+    [SerializeField] Material starMaterial;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,6 +20,7 @@ public class CheckPoint : MonoBehaviour
         if (collision.gameObject.GetComponent<PlayerMovement>())
         {
             GetComponent<SpriteRenderer>().color = Color.green;
+            GetComponent<SpriteRenderer>().material = starMaterial;
         }
     }
 }
