@@ -65,8 +65,11 @@ public class GetClip : MonoBehaviour
         }
         cable.GetComponent<LineRenderer>().SetPosition(0, transform.position);
 
-     
-            if (IHaveClip && inputActions.Movement.Interact.WasPressedThisFrame())
+        Debug.Log("Objet actuel : " + currentObject);
+        Debug.Log("Objet de départ : " + startObject);
+        Debug.Log("Dans la liste : " + StreetRamp.Contains(currentObject));
+        Debug.Log("Objets différents : " + (currentObject != startObject));
+        if (IHaveClip && inputActions.Movement.Interact.WasPressedThisFrame())
             {
                if (currentObject != null && StreetRamp.Contains(currentObject) && currentObject != startObject)
                 {
@@ -80,8 +83,8 @@ public class GetClip : MonoBehaviour
                     PereNoel.SetActive(true);
 
             }
-                else
-                {
+                else if (currentObject != null)
+            {
                     startObject = currentObject;
                     cable.SetActive(true);
                     cable.GetComponent<LineRenderer>().SetPosition(1, currentObject.transform.position);
