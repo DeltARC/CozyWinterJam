@@ -5,6 +5,7 @@ public class SnowflakesSpawner : MonoBehaviour
     [SerializeField] private float spawnRate = 1f;
     [SerializeField] private GameObject snowflakePrefab;
     [SerializeField] private float lifetime = 5f;
+    [SerializeField] private float spawnZ = 7f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -13,8 +14,8 @@ public class SnowflakesSpawner : MonoBehaviour
 
     private void SpawnSnowflake()
     {
-        float xPosition = Random.Range(-150f, 150f);
-        Vector3 spawnPosition = new Vector3(xPosition, 6f, 7f);
+        float xPosition = Random.Range(-100f, 100f);
+        Vector3 spawnPosition = new Vector3(xPosition, 6f, spawnZ);
         GameObject snowflake = Instantiate(snowflakePrefab, spawnPosition, Quaternion.identity);
         Destroy(snowflake, lifetime);
     }
