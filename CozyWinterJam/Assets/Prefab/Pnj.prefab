@@ -115,6 +115,7 @@ MonoBehaviour:
   player: {fileID: 0}
   playerRespawn: {fileID: 0}
   surprise: {fileID: 6450583257905442839}
+  animator: {fileID: 2072978813145075140}
 --- !u!114 &7414982790690918111
 MonoBehaviour:
   m_ObjectHideFlags: 0

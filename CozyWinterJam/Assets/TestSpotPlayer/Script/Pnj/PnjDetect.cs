@@ -8,6 +8,7 @@ public class PnjDetect : MonoBehaviour
     [SerializeField] private GameObject player;
     [SerializeField] private PlayerRespawn playerRespawn;
     [SerializeField] private AudioSource surprise;
+    [SerializeField] private Animator animator;
     bool Reloaded = true;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -31,12 +32,15 @@ public class PnjDetect : MonoBehaviour
             playerRespawn.Respawn();
             Reloaded = false;
             StartCoroutine(Reload());
+            animator.SetBool("Spotted", true);
         }
     }
 
     IEnumerator Reload()
     {
         yield return new WaitForSeconds(2f);
+        
         Reloaded = true;
+        animator.SetBool("Spotted", false);
     }
 }
