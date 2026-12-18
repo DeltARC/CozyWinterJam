@@ -25,10 +25,19 @@ public class PlayerMovements : MonoBehaviour
 
     [SerializeField] private Animator animator;
 
+    [SerializeField] private GameObject jumpFX;
+    [SerializeField] private GameObject wallJumpFX;
+
+    [SerializeField] private float wallFXOffset = 0.3f;
+    [SerializeField] private float groundFXOffset = 0.3f;
     private Rigidbody2D rb;
     private Vector2 movement;
     private InputSystem_Actions inputActions;
     [SerializeField] private SpriteRenderer playerSprite;
+    [SerializeField] private GameObject walkFX;
+    [SerializeField] private float walkFXInterval = 0.15f;
+
+    private float walkFXTimer;
 
     private void Awake()
     {
@@ -78,6 +87,25 @@ public class PlayerMovements : MonoBehaviour
         }
 
         animator.SetBool("isRunning", Mathf.Abs(movement.x) > 0f);
+        walkFXTimer -= Time.deltaTime;
+
+        if (isGrounded && Mathf.Abs(movement.x) > 0f
+            && Mathf.Abs(rb.linearVelocity.x) > 0.1f)
+        {
+            if (walkFXTimer <= 0f)
+            {
+                Vector3 position = transform.position
+                    + Vector3.down * groundFXOffset;
+
+                GameObject effect = Instantiate(
+                    walkFX, position, Quaternion.identity);
+
+                effect.GetComponent<SpriteRenderer>().flipX =
+                    playerSprite.flipX;
+
+                walkFXTimer = walkFXInterval;
+            }
+        }
     }
 
     private void MovePlayer()
@@ -117,6 +145,7 @@ public class PlayerMovements : MonoBehaviour
             jumpBufferCounter = 0f;
             coyoteTimer = 0f;
             jumpSound.Play();
+            SpawnJumpFX();
         }
         else if (isTouchingWall)
         {
@@ -125,6 +154,7 @@ public class PlayerMovements : MonoBehaviour
             wallJumpControlLockTimer = wallJumpControlLockDuration;
             jumpBufferCounter = 0f;
             jumpSound.Play();
+            SpawnWallJumpFX();
         }
     }
 
@@ -192,5 +222,23 @@ public class PlayerMovements : MonoBehaviour
         }
 
         isTouchingWall = false;
+    }
+
+    private void SpawnJumpFX()
+    {
+        Vector3 position = transform.position + Vector3.down * groundFXOffset;
+
+        Instantiate(jumpFX, position, Quaternion.identity);
+    }
+
+    private void SpawnWallJumpFX()
+    {
+        Vector3 position = transform.position - Vector3.right * wallJumpDirection * wallFXOffset;
+
+        GameObject effect = Instantiate(wallJumpFX, position, Quaternion.identity);
+
+        SpriteRenderer sprite = effect.GetComponent<SpriteRenderer>();
+
+        sprite.flipX = wallJumpDirection < 0;
     }
 }
