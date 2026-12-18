@@ -5,6 +5,7 @@ public class PereNoelMove : MonoBehaviour
 {
     int speed = 10;
     [SerializeField] GameObject gift;
+    [SerializeField] AudioSource pereNoel;
     private Vector2 direction = Vector2.right;
     GameObject newGift;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -34,8 +35,9 @@ public class PereNoelMove : MonoBehaviour
        yield return new WaitForSeconds(0.25f);
         
        newGift = Instantiate(gift, new Vector2(transform.position.x, transform.position.y - 1), Quaternion.identity);
-       
-       StartCoroutine(DestroyGifts());
+        pereNoel.Play();
+
+        StartCoroutine(DestroyGifts());
 
     }
 
