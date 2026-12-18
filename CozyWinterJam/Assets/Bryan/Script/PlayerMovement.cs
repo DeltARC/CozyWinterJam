@@ -52,6 +52,7 @@ public class PlayerMovement : MonoBehaviour
         UpdateJumpTimers();
         PlayerInput();
         Jump();
+        UpdateJumpAnimation();
     }
 
     private void FixedUpdate()
@@ -138,6 +139,13 @@ public class PlayerMovement : MonoBehaviour
         {
             coyoteTimer -= Time.deltaTime;
         }
+    }
+
+    private void UpdateJumpAnimation()
+    {
+        float verticalVelocity = rb.linearVelocity.y;
+        animator.SetBool("isJumping", verticalVelocity > 0f);
+        animator.SetBool("isFalling", !isGrounded && verticalVelocity < 0f);
     }
 
     private bool IsGrounded()
