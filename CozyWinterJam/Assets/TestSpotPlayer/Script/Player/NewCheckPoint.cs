@@ -18,6 +18,8 @@ public class NewCheckPoint : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if(collision.gameObject.GetComponent<CheckPoint>())
-        playerRespawn.checkPointPosition = transform.position;
+        {
+            playerRespawn.checkPointPosition = transform.position;
+        }
     }
 }

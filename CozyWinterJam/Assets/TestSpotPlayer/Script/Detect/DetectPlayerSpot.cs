@@ -3,12 +3,12 @@ using UnityEngine;
 
 public class DetectPlayerSpot : MonoBehaviour
 {
-    [SerializeField] PnjDetect Pnj;
+    [SerializeField] PnjDetect[] Pnj;
     [SerializeField] PlayerMovement playerMovement;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        Pnj = FindObjectsByType<PnjDetect>(FindObjectsSortMode.None);
     }
 
     // Update is called once per frame
@@ -20,7 +20,10 @@ public class DetectPlayerSpot : MonoBehaviour
     {
         if (collision.gameObject.GetComponent<PlayerController>())
         {
-            Pnj.PnjDetectPlayer();
+            foreach (var pnj in Pnj)
+            {
+                pnj.PnjDetectPlayer();
+            }
         }
     }
 }
