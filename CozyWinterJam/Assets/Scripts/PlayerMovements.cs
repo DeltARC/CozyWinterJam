@@ -259,4 +259,11 @@ public class PlayerMovements : MonoBehaviour
 
         sprite.flipX = wallJumpDirection < 0;
     }
+
+    public void ResetJumps()
+    {
+        jumpsRemaining = maxJumps;
+        coyoteTimer = 0f;
+        isGrounded = false;
+    }
 }

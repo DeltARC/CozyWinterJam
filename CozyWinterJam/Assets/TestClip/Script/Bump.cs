@@ -22,7 +22,13 @@ public class Bump : MonoBehaviour
     {
         if (collision.gameObject.GetComponentInParent<PlayerRespawn>())
         {
-            collision.rigidbody.AddForce( Vector2.up * bumpForce, ForceMode2D.Impulse);
+            collision.gameObject.GetComponentInParent<PlayerMovements>().ResetJumps();
+
+            collision.rigidbody.linearVelocity = new Vector2(
+                collision.rigidbody.linearVelocity.x, 0f);
+
+            collision.rigidbody.AddForce(Vector2.up * bumpForce, ForceMode2D.Impulse);
+
             animator.Play("Bumper", 0, 0f);
             bouing.Play();
         }
