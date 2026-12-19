@@ -38,7 +38,6 @@ public class PereNoelMove : MonoBehaviour
         newGift = Instantiate(gift, new Vector2(transform.position.x, transform.position.y - 1), Quaternion.identity);
         if(HOHOHO == true)
         {
-            pereNoel.Play();
             HOHOHO = false;
         }
 

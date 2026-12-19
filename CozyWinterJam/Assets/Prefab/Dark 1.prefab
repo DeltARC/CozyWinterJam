@@ -93,6 +93,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -187,6 +191,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -281,6 +289,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -375,6 +387,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -469,6 +485,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -520,6 +540,22 @@ PrefabInstance:
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8534734777034821001, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: m_Size.x
+      value: 3.468192
+      objectReference: {fileID: 0}
+    - target: {fileID: 8534734777034821001, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: m_Size.y
+      value: 96.05035
+      objectReference: {fileID: 0}
+    - target: {fileID: 8534734777034821001, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: m_Offset.x
+      value: -1.6082361
+      objectReference: {fileID: 0}
+    - target: {fileID: 8534734777034821001, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: m_Offset.y
+      value: 41.596813
       objectReference: {fileID: 0}
     - target: {fileID: 8534734777034821001, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
@@ -668,6 +704,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -762,6 +802,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -856,6 +900,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -950,6 +998,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1044,6 +1096,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1138,6 +1194,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1232,6 +1292,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1326,6 +1390,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1525,6 +1593,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1619,6 +1691,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1713,6 +1789,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1807,6 +1887,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1901,6 +1985,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -1995,6 +2083,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -2089,6 +2181,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -2183,6 +2279,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -2277,6 +2377,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -2371,6 +2475,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308
@@ -2465,6 +2573,10 @@ PrefabInstance:
       propertyPath: darknessSound
       value: 
       objectReference: {fileID: 5840373110121598498}
+    - target: {fileID: 2867796800045899675, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
+      propertyPath: canClip.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5338353152561157180, guid: 482a92eb7b184554dba715364d4e2a79, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40051308

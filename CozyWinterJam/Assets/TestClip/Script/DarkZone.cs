@@ -5,15 +5,25 @@ public class DarkZone : MonoBehaviour
 {
     [SerializeField] private SpriteRenderer sprite;
     [SerializeField] private float fadeDuration = 1.5f;
-    [SerializeField] CanClip canClip;
+    [SerializeField] private CanClip[] canClip;
     [SerializeField] private AudioSource darknessSound;
+
+    private bool isOpening;
 
     void Update()
     {
-        if (canClip.IsActivate == true)
+        if (isOpening) return;
+
+        foreach (var clip in canClip)
         {
-            Open();
+            if (clip.IsActivate == false)
+            {
+                return;
+            }
         }
+
+        isOpening = true;
+        Open();
     }
 
     public void Open()
@@ -31,8 +41,7 @@ public class DarkZone : MonoBehaviour
         {
             timer += Time.deltaTime;
 
-            color.a = Mathf.Lerp(
-                1f, 0f, timer / fadeDuration);
+            color.a = Mathf.Lerp(1f, 0f, timer / fadeDuration);
 
             sprite.color = color;
             darknessSound.Play();
