@@ -24,10 +24,12 @@ public class CheckPoint : MonoBehaviour
             GetComponent<SpriteRenderer>().material = starMaterial;
             if(confetti != null)
             {
-                confetti.SetActive(true);
                 GiftSound.Play();
+                confetti.SetActive(true);
+                
                 confetti = null;
             }
+            
             
 
         }

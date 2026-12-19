@@ -23,6 +23,7 @@ public class DarkZone : MonoBehaviour
 
     private IEnumerator Fade()
     {
+        GetComponent<Collider2D>().enabled = false;
         float timer = 0f;
         Color color = sprite.color;
 

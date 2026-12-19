@@ -210,6 +210,8 @@ public class PlayerMovements : MonoBehaviour
 
     private void UpdateCollisionContacts(Collision2D collision)
     {
+        Debug.Log("Collision avec : " + collision.gameObject.name, collision.gameObject);
+
         bool isGround = collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Wall");
 
         for (int i = 0; i < collision.contactCount; i++)
