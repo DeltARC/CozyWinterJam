@@ -11,6 +11,12 @@ public class UIManager : MonoBehaviour
     }
     public void UpdateScoreText(int scoreValue)
     {
+        if (scoreText == null)
+        {
+            Debug.LogError("Score text is not assigned in the UIManager Inspector.", this);
+            return;
+        }
+
         scoreText.text = scoreValue.ToString();
     }
 

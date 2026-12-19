@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e93931cf08c1b144a36a37042673e30, type: 3}
   m_Name: TwinklingStars
   m_EditorClassIdentifier: Assembly-CSharp::TwinklingStars
-  TwinklingStarsCount: 0
+  TwinklingStarsCount: 7

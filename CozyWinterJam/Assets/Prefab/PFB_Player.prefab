@@ -735,6 +735,10 @@ MonoBehaviour:
   clipSound: {fileID: 342234818102385787}
   StarSound: {fileID: 1124353310948048549}
   PereNoel: {fileID: 0}
+  twinklingStars: {fileID: 11400000, guid: 494a865e512cc3b4899662739bb85120, type: 2}
+  uIManager: {fileID: 0}
+  twinklingStarsQuota: 5
+  blackScreen: {fileID: 0}
 --- !u!82 &342234818102385787
 AudioSource:
   m_ObjectHideFlags: 0

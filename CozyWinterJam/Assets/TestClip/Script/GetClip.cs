@@ -6,6 +6,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
+using UnityEngine.SceneManagement;
 
 public class GetClip : MonoBehaviour
 {
@@ -24,7 +25,12 @@ public class GetClip : MonoBehaviour
     [SerializeField] GameObject PereNoel;
     [SerializeField] private float maxCableLength = 10f;
     private float blinkTimer = 0f;
-
+    [SerializeField] private TwinklingStars twinklingStars;
+    [SerializeField] private UIManager uIManager;
+    [SerializeField, Min(1)] private int twinklingStarsQuota = 5;
+    [SerializeField] private GameObject blackScreen;
+    private bool isLevelTransitioning;
+    private bool warnedAboutMissingUIManager;
 
 
 
@@ -44,7 +50,7 @@ public class GetClip : MonoBehaviour
     }
     void Start()
     {
-       
+        UpdateScoreUI();
     }
 
     // Update is called once per frame
@@ -74,6 +80,13 @@ public class GetClip : MonoBehaviour
                     currentObject.GetComponent<SpriteRenderer>().material = starMaterial;
                     currentObject.GetComponent<CanClip>().IsActivate = true;
                     StreetRamp.Remove(currentObject.gameObject);
+                    twinklingStars.TwinklingStarsCount++;
+                    UpdateScoreUI();
+                    if (twinklingStars.TwinklingStarsCount >= twinklingStarsQuota && !isLevelTransitioning)
+                    {
+                        isLevelTransitioning = true;
+                        StartCoroutine(TransitionToNextLevel());
+                    }
                     clipSound.Play();
                     StarSound.Play();
                     PereNoel.SetActive(true);
@@ -97,6 +110,50 @@ public class GetClip : MonoBehaviour
             }
 
 
+    }
+
+    private IEnumerator TransitionToNextLevel()
+    {
+        int activeBuildIndex = SceneManager.GetActiveScene().buildIndex;
+        int nextBuildIndex = activeBuildIndex + 1;
+
+        if (activeBuildIndex < 0 || nextBuildIndex >= SceneManager.sceneCountInBuildSettings)
+        {
+            Debug.LogError($"Cannot load the next level: no build scene follows '{SceneManager.GetActiveScene().name}'.", this);
+            isLevelTransitioning = false;
+            yield break;
+        }
+
+        if (blackScreen == null)
+        {
+            Debug.LogError("Assign the black screen GameObject in the GetClip Inspector.", this);
+            isLevelTransitioning = false;
+            yield break;
+        }
+
+        blackScreen.SetActive(true);
+        twinklingStars.TwinklingStarsCount = 0;
+        UpdateScoreUI();
+
+        yield return new WaitForSeconds(1f);
+
+        SceneManager.LoadScene(nextBuildIndex);
+    }
+
+    private void UpdateScoreUI()
+    {
+        if (uIManager == null)
+        {
+            if (!warnedAboutMissingUIManager)
+            {
+                Debug.LogWarning("UIManager is not assigned; the score text will not be updated.", this);
+                warnedAboutMissingUIManager = true;
+            }
+
+            return;
+        }
+
+        uIManager.UpdateScoreText(twinklingStars.TwinklingStarsCount);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
