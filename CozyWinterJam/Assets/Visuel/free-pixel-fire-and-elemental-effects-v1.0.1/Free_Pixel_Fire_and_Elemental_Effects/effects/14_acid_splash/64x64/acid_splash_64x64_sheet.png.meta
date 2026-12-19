@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: ba52b02785a01f446b21ba7dbcafb94b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6654727733616386679
+    second: acid_splash_64x64_sheet_0
+  - first:
+      213: -8531302968401646280
+    second: acid_splash_64x64_sheet_1
+  - first:
+      213: -5018678690305183627
+    second: acid_splash_64x64_sheet_2
+  - first:
+      213: 1169589020040192368
+    second: acid_splash_64x64_sheet_3
+  - first:
+      213: 7159562644511903453
+    second: acid_splash_64x64_sheet_4
+  - first:
+      213: 6700331645139187920
+    second: acid_splash_64x64_sheet_5
+  - first:
+      213: -7710162452802672953
+    second: acid_splash_64x64_sheet_6
+  - first:
+      213: -3323041204321953954
+    second: acid_splash_64x64_sheet_7
+  - first:
+      213: -5005956681249692438
+    second: acid_splash_64x64_sheet_8
+  - first:
+      213: 7553447669477284282
+    second: acid_splash_64x64_sheet_9
+  - first:
+      213: -3085323313978970013
+    second: acid_splash_64x64_sheet_10
+  - first:
+      213: 2844567610908312122
+    second: acid_splash_64x64_sheet_11
+  - first:
+      213: 6438444702725366456
+    second: acid_splash_64x64_sheet_12
+  - first:
+      213: 5608059602030866779
+    second: acid_splash_64x64_sheet_13
+  - first:
+      213: 6039164088770327823
+    second: acid_splash_64x64_sheet_14
+  - first:
+      213: -2648064604931539426
+    second: acid_splash_64x64_sheet_15
+  - first:
+      213: 724766223561768166
+    second: acid_splash_64x64_sheet_16
+  - first:
+      213: 7962294468258540948
+    second: acid_splash_64x64_sheet_17
+  - first:
+      213: 8462273372861390380
+    second: acid_splash_64x64_sheet_18
+  - first:
+      213: -2626639908999909727
+    second: acid_splash_64x64_sheet_19
+  - first:
+      213: -7238778349379151390
+    second: acid_splash_64x64_sheet_20
+  - first:
+      213: 4492849261213221385
+    second: acid_splash_64x64_sheet_21
+  - first:
+      213: 8021915769118854376
+    second: acid_splash_64x64_sheet_22
+  - first:
+      213: 4881518810851515871
+    second: acid_splash_64x64_sheet_23
+  - first:
+      213: 6301818497904552433
+    second: acid_splash_64x64_sheet_24
+  - first:
+      213: -4083557129543488996
+    second: acid_splash_64x64_sheet_25
+  - first:
+      213: 5863838061526811999
+    second: acid_splash_64x64_sheet_26
+  - first:
+      213: 4242433156787018993
+    second: acid_splash_64x64_sheet_27
+  - first:
+      213: -7071365126730262213
+    second: acid_splash_64x64_sheet_28
+  - first:
+      213: -4784639422309634870
+    second: acid_splash_64x64_sheet_29
+  - first:
+      213: -8910217715037100878
+    second: acid_splash_64x64_sheet_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 4
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772252f8d975a5c50800000000000000
+      internalID: 6654727733616386679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 19
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d2f29a629ba9980800000000000000
+      internalID: -8531302968401646280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 25
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570798e32521a5ab0800000000000000
+      internalID: -5018678690305183627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 21
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07161b854073b3010800000000000000
+      internalID: 1169589020040192368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 27
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddec94dca40eb5360800000000000000
+      internalID: 7159562644511903453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 21
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d874d1a12c5cfc50800000000000000
+      internalID: 6700331645139187920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 27
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c664207910000590800000000000000
+      internalID: -7710162452802672953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57576281af22e1d0800000000000000
+      internalID: -3323041204321953954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 27
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae46e1dcbe4478ab0800000000000000
+      internalID: -5005956681249692438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab912b0b2ac33d860800000000000000
+      internalID: 7553447669477284282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 27
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3607d0deacabe25d0800000000000000
+      internalID: -3085323313978970013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 22
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3285c3cb2fe97720800000000000000
+      internalID: 2844567610908312122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2e0f34853f95950800000000000000
+      internalID: 6438444702725366456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 5
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51b44ace74d3dd40800000000000000
+      internalID: 5608059602030866779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 4
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05737bedbb6fc350800000000000000
+      internalID: 6039164088770327823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 13
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e35c8954f204bd0800000000000000
+      internalID: -2648064604931539426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 13
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecb9945a03ee0a00800000000000000
+      internalID: 724766223561768166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 11
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dab9102a0cf7e60800000000000000
+      internalID: 7962294468258540948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e56ad2cc8007570800000000000000
+      internalID: 8462273372861390380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 16
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae22375bec4c8bd0800000000000000
+      internalID: -2626639908999909727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 19
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e99775a171ba8b90800000000000000
+      internalID: -7238778349379151390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9028df3599ec95e30800000000000000
+      internalID: 4492849261213221385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec0f6cd3e1935f60800000000000000
+      internalID: 8021915769118854376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 2
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd113dbe73aeb340800000000000000
+      internalID: 4881518810851515871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 4
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9269e098e847750800000000000000
+      internalID: 6301818497904552433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1aeb812d6a4457c0800000000000000
+      internalID: -4083557129543488996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 3
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5588b526a9806150800000000000000
+      internalID: 5863838061526811999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc11ad8a7620ea30800000000000000
+      internalID: 4242433156787018993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 0
+        width: 52
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39582802e67ddd90800000000000000
+      internalID: -7071365126730262213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 2
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc67e6abcb899db0800000000000000
+      internalID: -4784639422309634870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_splash_64x64_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 0
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b422df423c885480800000000000000
+      internalID: -8910217715037100878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      acid_splash_64x64_sheet_0: 6654727733616386679
+      acid_splash_64x64_sheet_1: -8531302968401646280
+      acid_splash_64x64_sheet_10: -3085323313978970013
+      acid_splash_64x64_sheet_11: 2844567610908312122
+      acid_splash_64x64_sheet_12: 6438444702725366456
+      acid_splash_64x64_sheet_13: 5608059602030866779
+      acid_splash_64x64_sheet_14: 6039164088770327823
+      acid_splash_64x64_sheet_15: -2648064604931539426
+      acid_splash_64x64_sheet_16: 724766223561768166
+      acid_splash_64x64_sheet_17: 7962294468258540948
+      acid_splash_64x64_sheet_18: 8462273372861390380
+      acid_splash_64x64_sheet_19: -2626639908999909727
+      acid_splash_64x64_sheet_2: -5018678690305183627
+      acid_splash_64x64_sheet_20: -7238778349379151390
+      acid_splash_64x64_sheet_21: 4492849261213221385
+      acid_splash_64x64_sheet_22: 8021915769118854376
+      acid_splash_64x64_sheet_23: 4881518810851515871
+      acid_splash_64x64_sheet_24: 6301818497904552433
+      acid_splash_64x64_sheet_25: -4083557129543488996
+      acid_splash_64x64_sheet_26: 5863838061526811999
+      acid_splash_64x64_sheet_27: 4242433156787018993
+      acid_splash_64x64_sheet_28: -7071365126730262213
+      acid_splash_64x64_sheet_29: -4784639422309634870
+      acid_splash_64x64_sheet_3: 1169589020040192368
+      acid_splash_64x64_sheet_30: -8910217715037100878
+      acid_splash_64x64_sheet_4: 7159562644511903453
+      acid_splash_64x64_sheet_5: 6700331645139187920
+      acid_splash_64x64_sheet_6: -7710162452802672953
+      acid_splash_64x64_sheet_7: -3323041204321953954
+      acid_splash_64x64_sheet_8: -5005956681249692438
+      acid_splash_64x64_sheet_9: 7553447669477284282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -23,6 +23,7 @@ public class GetClip : MonoBehaviour
     [SerializeField] AudioSource StarSound;
     [SerializeField] GameObject PereNoel;
     [SerializeField] private float maxCableLength = 10f;
+    private float blinkTimer = 0f;
 
 
 
@@ -51,10 +52,9 @@ public class GetClip : MonoBehaviour
     {
         if (IHaveClip && startObject != null)
         {
-            float distance = Vector3.Distance(
-                transform.position,
-                startObject.transform.position
-            );
+            float distance = Vector3.Distance(transform.position,startObject.transform.position);
+            LineRenderer line = cable.GetComponent<LineRenderer>();
+
 
             if (distance > maxCableLength)
             {
@@ -65,10 +65,6 @@ public class GetClip : MonoBehaviour
         }
         cable.GetComponent<LineRenderer>().SetPosition(0, transform.position);
 
-        Debug.Log("Objet actuel : " + currentObject);
-        Debug.Log("Objet de départ : " + startObject);
-        Debug.Log("Dans la liste : " + StreetRamp.Contains(currentObject));
-        Debug.Log("Objets différents : " + (currentObject != startObject));
         if (IHaveClip && inputActions.Movement.Interact.WasPressedThisFrame())
             {
                if (currentObject != null && StreetRamp.Contains(currentObject) && currentObject != startObject)

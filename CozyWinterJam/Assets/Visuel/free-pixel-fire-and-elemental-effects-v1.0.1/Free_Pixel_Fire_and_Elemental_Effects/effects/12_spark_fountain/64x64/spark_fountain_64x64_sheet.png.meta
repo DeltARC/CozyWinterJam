@@ -1,0 +1,2327 @@
+fileFormatVersion: 2
+guid: 61e86614b1a41e148858d3d1f86a5877
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5235054276765748298
+    second: spark_fountain_64x64_sheet_0
+  - first:
+      213: 2550688428075116090
+    second: spark_fountain_64x64_sheet_1
+  - first:
+      213: 2690994136735941983
+    second: spark_fountain_64x64_sheet_2
+  - first:
+      213: -7144186785727889477
+    second: spark_fountain_64x64_sheet_3
+  - first:
+      213: 2110625395439730341
+    second: spark_fountain_64x64_sheet_4
+  - first:
+      213: -5784022705215659565
+    second: spark_fountain_64x64_sheet_5
+  - first:
+      213: -3918683368467528018
+    second: spark_fountain_64x64_sheet_6
+  - first:
+      213: 1856512079306979596
+    second: spark_fountain_64x64_sheet_7
+  - first:
+      213: 9086253105932710610
+    second: spark_fountain_64x64_sheet_8
+  - first:
+      213: 1439009617139045184
+    second: spark_fountain_64x64_sheet_9
+  - first:
+      213: -2956096250237888785
+    second: spark_fountain_64x64_sheet_10
+  - first:
+      213: -2663692839348156274
+    second: spark_fountain_64x64_sheet_11
+  - first:
+      213: -5774873613484415213
+    second: spark_fountain_64x64_sheet_12
+  - first:
+      213: 6649771887481793765
+    second: spark_fountain_64x64_sheet_13
+  - first:
+      213: 5302075473603311592
+    second: spark_fountain_64x64_sheet_14
+  - first:
+      213: -7055735153262764506
+    second: spark_fountain_64x64_sheet_15
+  - first:
+      213: 3216950544476053559
+    second: spark_fountain_64x64_sheet_16
+  - first:
+      213: -6701416390425422556
+    second: spark_fountain_64x64_sheet_17
+  - first:
+      213: -7420225748992671752
+    second: spark_fountain_64x64_sheet_18
+  - first:
+      213: 7955231754861104429
+    second: spark_fountain_64x64_sheet_19
+  - first:
+      213: 5813518731624330296
+    second: spark_fountain_64x64_sheet_20
+  - first:
+      213: -5297519500952680662
+    second: spark_fountain_64x64_sheet_21
+  - first:
+      213: 3004383421413847110
+    second: spark_fountain_64x64_sheet_22
+  - first:
+      213: -1770432862406898682
+    second: spark_fountain_64x64_sheet_23
+  - first:
+      213: 5020137388258982190
+    second: spark_fountain_64x64_sheet_24
+  - first:
+      213: -6285199665727937773
+    second: spark_fountain_64x64_sheet_25
+  - first:
+      213: -2421589020588245719
+    second: spark_fountain_64x64_sheet_26
+  - first:
+      213: 6726031739792722361
+    second: spark_fountain_64x64_sheet_27
+  - first:
+      213: 2037198582865952971
+    second: spark_fountain_64x64_sheet_28
+  - first:
+      213: -542081712339536830
+    second: spark_fountain_64x64_sheet_29
+  - first:
+      213: 4178550343169933038
+    second: spark_fountain_64x64_sheet_30
+  - first:
+      213: 2569027865402066144
+    second: spark_fountain_64x64_sheet_31
+  - first:
+      213: -2092402371551372764
+    second: spark_fountain_64x64_sheet_32
+  - first:
+      213: -4721869331431318090
+    second: spark_fountain_64x64_sheet_33
+  - first:
+      213: 4506257700401721547
+    second: spark_fountain_64x64_sheet_34
+  - first:
+      213: 7059928383193864028
+    second: spark_fountain_64x64_sheet_35
+  - first:
+      213: -7519276120039529628
+    second: spark_fountain_64x64_sheet_36
+  - first:
+      213: -961437885102165329
+    second: spark_fountain_64x64_sheet_37
+  - first:
+      213: -6278835222663808649
+    second: spark_fountain_64x64_sheet_38
+  - first:
+      213: -4443770489268075250
+    second: spark_fountain_64x64_sheet_39
+  - first:
+      213: -2523581124373176236
+    second: spark_fountain_64x64_sheet_40
+  - first:
+      213: -8320845379658501658
+    second: spark_fountain_64x64_sheet_41
+  - first:
+      213: -8364389185369105813
+    second: spark_fountain_64x64_sheet_42
+  - first:
+      213: -2491008314518699999
+    second: spark_fountain_64x64_sheet_43
+  - first:
+      213: 6360201920169152750
+    second: spark_fountain_64x64_sheet_44
+  - first:
+      213: 3579488721644003262
+    second: spark_fountain_64x64_sheet_45
+  - first:
+      213: -6683909675184660315
+    second: spark_fountain_64x64_sheet_46
+  - first:
+      213: -7784140067853735475
+    second: spark_fountain_64x64_sheet_47
+  - first:
+      213: -3169351971043297242
+    second: spark_fountain_64x64_sheet_48
+  - first:
+      213: 5032838886213860263
+    second: spark_fountain_64x64_sheet_49
+  - first:
+      213: -5013499154069409811
+    second: spark_fountain_64x64_sheet_50
+  - first:
+      213: 5355068416133094952
+    second: spark_fountain_64x64_sheet_51
+  - first:
+      213: 3878950651570288678
+    second: spark_fountain_64x64_sheet_52
+  - first:
+      213: 1890040321085184258
+    second: spark_fountain_64x64_sheet_53
+  - first:
+      213: 4810215027877129479
+    second: spark_fountain_64x64_sheet_54
+  - first:
+      213: -3341651233035308401
+    second: spark_fountain_64x64_sheet_55
+  - first:
+      213: 6420364449476628898
+    second: spark_fountain_64x64_sheet_56
+  - first:
+      213: 1182336257115413983
+    second: spark_fountain_64x64_sheet_57
+  - first:
+      213: 4133809434081221372
+    second: spark_fountain_64x64_sheet_58
+  - first:
+      213: -7049109969426312862
+    second: spark_fountain_64x64_sheet_59
+  - first:
+      213: -2588283599360762594
+    second: spark_fountain_64x64_sheet_60
+  - first:
+      213: -6381000625121912436
+    second: spark_fountain_64x64_sheet_61
+  - first:
+      213: -7666137775841552890
+    second: spark_fountain_64x64_sheet_62
+  - first:
+      213: -3308411302831635513
+    second: spark_fountain_64x64_sheet_63
+  - first:
+      213: 8865644735616642297
+    second: spark_fountain_64x64_sheet_64
+  - first:
+      213: -4990187798254257604
+    second: spark_fountain_64x64_sheet_65
+  - first:
+      213: -7344278952786086578
+    second: spark_fountain_64x64_sheet_66
+  - first:
+      213: -2819782008197632710
+    second: spark_fountain_64x64_sheet_67
+  - first:
+      213: -2169173668439849854
+    second: spark_fountain_64x64_sheet_68
+  - first:
+      213: -3020515645170475835
+    second: spark_fountain_64x64_sheet_69
+  - first:
+      213: 5780503916912773892
+    second: spark_fountain_64x64_sheet_70
+  - first:
+      213: 8677727729730380544
+    second: spark_fountain_64x64_sheet_71
+  - first:
+      213: 7006388548243565470
+    second: spark_fountain_64x64_sheet_72
+  - first:
+      213: -845945386083929703
+    second: spark_fountain_64x64_sheet_73
+  - first:
+      213: 4288304763227377753
+    second: spark_fountain_64x64_sheet_74
+  - first:
+      213: 8147196101485969598
+    second: spark_fountain_64x64_sheet_75
+  - first:
+      213: -3588667782278388548
+    second: spark_fountain_64x64_sheet_76
+  - first:
+      213: 8160284228670252296
+    second: spark_fountain_64x64_sheet_77
+  - first:
+      213: -861862363646252783
+    second: spark_fountain_64x64_sheet_78
+  - first:
+      213: 2749116410926661226
+    second: spark_fountain_64x64_sheet_79
+  - first:
+      213: -2490990065835117928
+    second: spark_fountain_64x64_sheet_80
+  - first:
+      213: 6118298259626412596
+    second: spark_fountain_64x64_sheet_81
+  - first:
+      213: 5217184162522113938
+    second: spark_fountain_64x64_sheet_82
+  - first:
+      213: 8874244889307866402
+    second: spark_fountain_64x64_sheet_83
+  - first:
+      213: 8341148922505941264
+    second: spark_fountain_64x64_sheet_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 22
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c0382d026a6a840800000000000000
+      internalID: 5235054276765748298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 3
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36ed187c9dd56320800000000000000
+      internalID: 2550688428075116090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f550ecce8e4585520800000000000000
+      internalID: 2690994136735941983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 22
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf36ab48ffbadc90800000000000000
+      internalID: -7144186785727889477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 3
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae7a155d927a4d10800000000000000
+      internalID: 2110625395439730341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 19
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1a3d2aef50bbfa0800000000000000
+      internalID: -5784022705215659565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6034b0d3a0e99c0800000000000000
+      internalID: -3918683368467528018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 3
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09705066e7a3c910800000000000000
+      internalID: 1856512079306979596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2b86e0f0bd81e70800000000000000
+      internalID: 9086253105932710610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04391f16f9368f310800000000000000
+      internalID: 1439009617139045184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 3
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6d4ba5f16d9f6d0800000000000000
+      internalID: -2956096250237888785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88c6e7b979a80bd0800000000000000
+      internalID: -2663692839348156274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3172c7d8b078bdfa0800000000000000
+      internalID: -5774873613484415213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec2bb6bc4cb84c50800000000000000
+      internalID: 6649771887481793765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 19
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7bf683d81c49940800000000000000
+      internalID: 5302075473603311592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e5980d24ef41e90800000000000000
+      internalID: -7055735153262764506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730ae7fd977e4ac20800000000000000
+      internalID: 3216950544476053559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 12
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42556bc6c49cff2a0800000000000000
+      internalID: -6701416390425422556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 17
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffb51eceff060990800000000000000
+      internalID: -7420225748992671752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d4766e129a66e60800000000000000
+      internalID: 7955231754861104429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 18
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8343c8d2c74cda050800000000000000
+      internalID: 5813518731624330296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 13
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27c203d41e6b76b0800000000000000
+      internalID: -5297519500952680662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 22
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640f17acdc6b1b920800000000000000
+      internalID: 3004383421413847110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 13
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c0f8911b82e67e0800000000000000
+      internalID: -1770432862406898682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 22
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2975d65b5c1ba540800000000000000
+      internalID: 5020137388258982190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313e1e5543c76c8a0800000000000000
+      internalID: -6285199665727937773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 21
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92df9dbad99c46ed0800000000000000
+      internalID: -2421589020588245719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b909563b3aa75d50800000000000000
+      internalID: 6726031739792722361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc087ac4155954c10800000000000000
+      internalID: 2037198582865952971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 3
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24434c00e832a78f0800000000000000
+      internalID: -542081712339536830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeefab0f5613df930800000000000000
+      internalID: 4178550343169933038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4ce577b3507a320800000000000000
+      internalID: 2569027865402066144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 13
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ade7c012b46f2e0800000000000000
+      internalID: -2092402371551372764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 11
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd99305cdc887eb0800000000000000
+      internalID: -4721869331431318090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 10
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc030dad081798e30800000000000000
+      internalID: 4506257700401721547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 14
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57d7fb9577e9f160800000000000000
+      internalID: 7059928383193864028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 11
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46367f8253a26a790800000000000000
+      internalID: -7519276120039529628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 14
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2f1e0665948a2f0800000000000000
+      internalID: -961437885102165329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779b9e5b1a81dd8a0800000000000000
+      internalID: -6278835222663808649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0500dbb84e8452c0800000000000000
+      internalID: -4443770489268075250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4502bdf76507afcd0800000000000000
+      internalID: -2523581124373176236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e13182863b668c80800000000000000
+      internalID: -8320845379658501658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 15
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a94f23a58bbeb80800000000000000
+      internalID: -8364389185369105813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1208198c2292e6dd0800000000000000
+      internalID: -2491008314518699999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 12
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee09077d2f9f34850800000000000000
+      internalID: 6360201920169152750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 9
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf9b130706eca130800000000000000
+      internalID: 3579488721644003262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 3
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a062d3309bfd33a0800000000000000
+      internalID: -6683909675184660315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 13
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc961b5b9dd29f390800000000000000
+      internalID: -7784140067853735475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628b7cd9c233404d0800000000000000
+      internalID: -3169351971043297242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 12
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abbc884d4c38d540800000000000000
+      internalID: 5032838886213860263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 3
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defa8fff4197c6ab0800000000000000
+      internalID: -5013499154069409811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ed6832a56015a40800000000000000
+      internalID: 5355068416133094952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628fd18e01dc4d530800000000000000
+      internalID: 3878950651570288678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 3
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209927d78a5ca3a10800000000000000
+      internalID: 1890040321085184258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 15
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70dacdd051151c240800000000000000
+      internalID: 4810215027877129479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 16
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f823fab88e110a1d0800000000000000
+      internalID: -3341651233035308401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 10
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1d9934377b91950800000000000000
+      internalID: 6420364449476628898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 15
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdddd62cf80886010800000000000000
+      internalID: 1182336257115413983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 11
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfad19747cd3e5930800000000000000
+      internalID: 4133809434081221372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 14
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2611ea1a4d78c2e90800000000000000
+      internalID: -7049109969426312862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 14
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1dd12a97c1941cd0800000000000000
+      internalID: -2588283599360762594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 14
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89101c4db12277a0800000000000000
+      internalID: -6381000625121912436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 13
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606d2cf4f486c9590800000000000000
+      internalID: -7666137775841552890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c345d3e2792612d0800000000000000
+      internalID: -3308411302831635513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fced333ae8190b70800000000000000
+      internalID: 8865644735616642297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 8
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3af09af2aa4fbab0800000000000000
+      internalID: -4990187798254257604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 2
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45becf3431e31a90800000000000000
+      internalID: -7344278952786086578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3da751143f1ed8d0800000000000000
+      internalID: -2819782008197632710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28403849a0c85e1e0800000000000000
+      internalID: -2169173668439849854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 3
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc9a1b2609f416d0800000000000000
+      internalID: -3020515645170475835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 8
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b075e9fa9783050800000000000000
+      internalID: 5780503916912773892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 3
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003e224c46b7d6870800000000000000
+      internalID: 8677727729730380544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b2c606341bb3160800000000000000
+      internalID: 7006388548243565470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991361347299244f0800000000000000
+      internalID: -845945386083929703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95098c4367e138b30800000000000000
+      internalID: 4288304763227377753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 6
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0c48840b7a01170800000000000000
+      internalID: 8147196101485969598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 8
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb468646aad723ec0800000000000000
+      internalID: -3588667782278388548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805ec1c55472f3170800000000000000
+      internalID: 8160284228670252296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 7
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11926912fbc0a04f0800000000000000
+      internalID: -861862363646252783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 0
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6efa7f6fc2d62620800000000000000
+      internalID: 2749116410926661226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892fed2abb93e6dd0800000000000000
+      internalID: -2490990065835117928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 7
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a4cead9df88e450800000000000000
+      internalID: 6118298259626412596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297acee9a59276840800000000000000
+      internalID: 5217184162522113938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225650585b6a72b70800000000000000
+      internalID: 8874244889307866402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spark_fountain_64x64_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011599070c6b1c370800000000000000
+      internalID: 8341148922505941264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spark_fountain_64x64_sheet_0: 5235054276765748298
+      spark_fountain_64x64_sheet_1: 2550688428075116090
+      spark_fountain_64x64_sheet_10: -2956096250237888785
+      spark_fountain_64x64_sheet_11: -2663692839348156274
+      spark_fountain_64x64_sheet_12: -5774873613484415213
+      spark_fountain_64x64_sheet_13: 6649771887481793765
+      spark_fountain_64x64_sheet_14: 5302075473603311592
+      spark_fountain_64x64_sheet_15: -7055735153262764506
+      spark_fountain_64x64_sheet_16: 3216950544476053559
+      spark_fountain_64x64_sheet_17: -6701416390425422556
+      spark_fountain_64x64_sheet_18: -7420225748992671752
+      spark_fountain_64x64_sheet_19: 7955231754861104429
+      spark_fountain_64x64_sheet_2: 2690994136735941983
+      spark_fountain_64x64_sheet_20: 5813518731624330296
+      spark_fountain_64x64_sheet_21: -5297519500952680662
+      spark_fountain_64x64_sheet_22: 3004383421413847110
+      spark_fountain_64x64_sheet_23: -1770432862406898682
+      spark_fountain_64x64_sheet_24: 5020137388258982190
+      spark_fountain_64x64_sheet_25: -6285199665727937773
+      spark_fountain_64x64_sheet_26: -2421589020588245719
+      spark_fountain_64x64_sheet_27: 6726031739792722361
+      spark_fountain_64x64_sheet_28: 2037198582865952971
+      spark_fountain_64x64_sheet_29: -542081712339536830
+      spark_fountain_64x64_sheet_3: -7144186785727889477
+      spark_fountain_64x64_sheet_30: 4178550343169933038
+      spark_fountain_64x64_sheet_31: 2569027865402066144
+      spark_fountain_64x64_sheet_32: -2092402371551372764
+      spark_fountain_64x64_sheet_33: -4721869331431318090
+      spark_fountain_64x64_sheet_34: 4506257700401721547
+      spark_fountain_64x64_sheet_35: 7059928383193864028
+      spark_fountain_64x64_sheet_36: -7519276120039529628
+      spark_fountain_64x64_sheet_37: -961437885102165329
+      spark_fountain_64x64_sheet_38: -6278835222663808649
+      spark_fountain_64x64_sheet_39: -4443770489268075250
+      spark_fountain_64x64_sheet_4: 2110625395439730341
+      spark_fountain_64x64_sheet_40: -2523581124373176236
+      spark_fountain_64x64_sheet_41: -8320845379658501658
+      spark_fountain_64x64_sheet_42: -8364389185369105813
+      spark_fountain_64x64_sheet_43: -2491008314518699999
+      spark_fountain_64x64_sheet_44: 6360201920169152750
+      spark_fountain_64x64_sheet_45: 3579488721644003262
+      spark_fountain_64x64_sheet_46: -6683909675184660315
+      spark_fountain_64x64_sheet_47: -7784140067853735475
+      spark_fountain_64x64_sheet_48: -3169351971043297242
+      spark_fountain_64x64_sheet_49: 5032838886213860263
+      spark_fountain_64x64_sheet_5: -5784022705215659565
+      spark_fountain_64x64_sheet_50: -5013499154069409811
+      spark_fountain_64x64_sheet_51: 5355068416133094952
+      spark_fountain_64x64_sheet_52: 3878950651570288678
+      spark_fountain_64x64_sheet_53: 1890040321085184258
+      spark_fountain_64x64_sheet_54: 4810215027877129479
+      spark_fountain_64x64_sheet_55: -3341651233035308401
+      spark_fountain_64x64_sheet_56: 6420364449476628898
+      spark_fountain_64x64_sheet_57: 1182336257115413983
+      spark_fountain_64x64_sheet_58: 4133809434081221372
+      spark_fountain_64x64_sheet_59: -7049109969426312862
+      spark_fountain_64x64_sheet_6: -3918683368467528018
+      spark_fountain_64x64_sheet_60: -2588283599360762594
+      spark_fountain_64x64_sheet_61: -6381000625121912436
+      spark_fountain_64x64_sheet_62: -7666137775841552890
+      spark_fountain_64x64_sheet_63: -3308411302831635513
+      spark_fountain_64x64_sheet_64: 8865644735616642297
+      spark_fountain_64x64_sheet_65: -4990187798254257604
+      spark_fountain_64x64_sheet_66: -7344278952786086578
+      spark_fountain_64x64_sheet_67: -2819782008197632710
+      spark_fountain_64x64_sheet_68: -2169173668439849854
+      spark_fountain_64x64_sheet_69: -3020515645170475835
+      spark_fountain_64x64_sheet_7: 1856512079306979596
+      spark_fountain_64x64_sheet_70: 5780503916912773892
+      spark_fountain_64x64_sheet_71: 8677727729730380544
+      spark_fountain_64x64_sheet_72: 7006388548243565470
+      spark_fountain_64x64_sheet_73: -845945386083929703
+      spark_fountain_64x64_sheet_74: 4288304763227377753
+      spark_fountain_64x64_sheet_75: 8147196101485969598
+      spark_fountain_64x64_sheet_76: -3588667782278388548
+      spark_fountain_64x64_sheet_77: 8160284228670252296
+      spark_fountain_64x64_sheet_78: -861862363646252783
+      spark_fountain_64x64_sheet_79: 2749116410926661226
+      spark_fountain_64x64_sheet_8: 9086253105932710610
+      spark_fountain_64x64_sheet_80: -2490990065835117928
+      spark_fountain_64x64_sheet_81: 6118298259626412596
+      spark_fountain_64x64_sheet_82: 5217184162522113938
+      spark_fountain_64x64_sheet_83: 8874244889307866402
+      spark_fountain_64x64_sheet_84: 8341148922505941264
+      spark_fountain_64x64_sheet_9: 1439009617139045184
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

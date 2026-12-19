@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: a88543913f459ca45a1d2d7c4437d148
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6127360460835093160
+    second: snow_swirl_64x64_sheet_0
+  - first:
+      213: -7520336912675385745
+    second: snow_swirl_64x64_sheet_1
+  - first:
+      213: 2667607267606266441
+    second: snow_swirl_64x64_sheet_2
+  - first:
+      213: 7149043981252458004
+    second: snow_swirl_64x64_sheet_3
+  - first:
+      213: 6037598325856219116
+    second: snow_swirl_64x64_sheet_4
+  - first:
+      213: 1462125055034849427
+    second: snow_swirl_64x64_sheet_5
+  - first:
+      213: 2990474916244732749
+    second: snow_swirl_64x64_sheet_6
+  - first:
+      213: 5601438086420542046
+    second: snow_swirl_64x64_sheet_7
+  - first:
+      213: 7773806109688925233
+    second: snow_swirl_64x64_sheet_8
+  - first:
+      213: 295959362310591822
+    second: snow_swirl_64x64_sheet_9
+  - first:
+      213: 5641987966680978618
+    second: snow_swirl_64x64_sheet_10
+  - first:
+      213: 142890824367539193
+    second: snow_swirl_64x64_sheet_11
+  - first:
+      213: 4724776076589340921
+    second: snow_swirl_64x64_sheet_12
+  - first:
+      213: 2670986860009964595
+    second: snow_swirl_64x64_sheet_13
+  - first:
+      213: -8072988094909658789
+    second: snow_swirl_64x64_sheet_14
+  - first:
+      213: -7364321083800209837
+    second: snow_swirl_64x64_sheet_15
+  - first:
+      213: -7965550987266712056
+    second: snow_swirl_64x64_sheet_16
+  - first:
+      213: -7671461315763455718
+    second: snow_swirl_64x64_sheet_17
+  - first:
+      213: -3352894004270649032
+    second: snow_swirl_64x64_sheet_18
+  - first:
+      213: 85741699872140225
+    second: snow_swirl_64x64_sheet_19
+  - first:
+      213: 4227382666241973212
+    second: snow_swirl_64x64_sheet_20
+  - first:
+      213: 8295297116016366607
+    second: snow_swirl_64x64_sheet_21
+  - first:
+      213: 1362352076843496227
+    second: snow_swirl_64x64_sheet_22
+  - first:
+      213: 1128632057548334288
+    second: snow_swirl_64x64_sheet_23
+  - first:
+      213: 8297121096121065977
+    second: snow_swirl_64x64_sheet_24
+  - first:
+      213: 9103478370784886899
+    second: snow_swirl_64x64_sheet_25
+  - first:
+      213: -1297914026611671395
+    second: snow_swirl_64x64_sheet_26
+  - first:
+      213: -6561896279011744268
+    second: snow_swirl_64x64_sheet_27
+  - first:
+      213: 7784280527232211304
+    second: snow_swirl_64x64_sheet_28
+  - first:
+      213: -1045112572905243150
+    second: snow_swirl_64x64_sheet_29
+  - first:
+      213: -1340183316360039859
+    second: snow_swirl_64x64_sheet_30
+  - first:
+      213: -3878649566876426308
+    second: snow_swirl_64x64_sheet_31
+  - first:
+      213: -3736429686935719463
+    second: snow_swirl_64x64_sheet_32
+  - first:
+      213: 8271472466906942150
+    second: snow_swirl_64x64_sheet_33
+  - first:
+      213: 4471320973573433006
+    second: snow_swirl_64x64_sheet_34
+  - first:
+      213: -1840631878514557719
+    second: snow_swirl_64x64_sheet_35
+  - first:
+      213: 8304368385990821676
+    second: snow_swirl_64x64_sheet_36
+  - first:
+      213: -3276187117598695213
+    second: snow_swirl_64x64_sheet_37
+  - first:
+      213: 4011117861953674224
+    second: snow_swirl_64x64_sheet_38
+  - first:
+      213: 7328182633018880398
+    second: snow_swirl_64x64_sheet_39
+  - first:
+      213: 7841058694958292571
+    second: snow_swirl_64x64_sheet_40
+  - first:
+      213: -643946206288850008
+    second: snow_swirl_64x64_sheet_41
+  - first:
+      213: 2872643454137693354
+    second: snow_swirl_64x64_sheet_42
+  - first:
+      213: -459037163068551284
+    second: snow_swirl_64x64_sheet_43
+  - first:
+      213: -4885212883149733276
+    second: snow_swirl_64x64_sheet_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 14
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa79deffd1c80550800000000000000
+      internalID: 6127360460835093160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 18
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ec9b02c6562a790800000000000000
+      internalID: -7520336912675385745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 14
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9420ce12dae350520800000000000000
+      internalID: 2667607267606266441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 15
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416723aaf91863360800000000000000
+      internalID: 7149043981252458004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 15
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef272550bbd9c350800000000000000
+      internalID: 6037598325856219116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 17
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398fc8aadf28a4410800000000000000
+      internalID: 1462125055034849427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 28
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bbb74971d408920800000000000000
+      internalID: 2990474916244732749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 14
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52b07c034e4cbd40800000000000000
+      internalID: 5601438086420542046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 18
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c05c8287b12eb60800000000000000
+      internalID: 7773806109688925233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 24
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e455972d8757b1400800000000000000
+      internalID: 295959362310591822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 35
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab45c05c92e5c4e40800000000000000
+      internalID: 5641987966680978618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 15
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3071c9276abf100800000000000000
+      internalID: 142890824367539193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 26
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f81f580fc6c19140800000000000000
+      internalID: 4724776076589340921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 16
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33441aec560411520800000000000000
+      internalID: 2670986860009964595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 22
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59c3f6a91cf6ff80800000000000000
+      internalID: -8072988094909658789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 33
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3563b2cfdfcacc990800000000000000
+      internalID: -7364321083800209837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 25
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e94b3949da47190800000000000000
+      internalID: -7965550987266712056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 18
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19b4c5149e798590800000000000000
+      internalID: -7671461315763455718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 23
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83139e1eaa02871d0800000000000000
+      internalID: -3352894004270649032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 35
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb215b2f9d903100800000000000000
+      internalID: 85741699872140225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 29
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb1ff6232eaaaa30800000000000000
+      internalID: 4227382666241973212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 20
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f045a72d6c0de1370800000000000000
+      internalID: 8295297116016366607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 21
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323b54feefb08e210800000000000000
+      internalID: 1362352076843496227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 34
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4694860e4b9af00800000000000000
+      internalID: 1128632057548334288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 27
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f122b84dab452370800000000000000
+      internalID: 8297121096121065977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 23
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370c51f885d065e70800000000000000
+      internalID: 9103478370784886899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 34
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e70d6c112ecfde0800000000000000
+      internalID: -1297914026611671395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 23
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f52c84c9167fe4a0800000000000000
+      internalID: -6561896279011744268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 21
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8699aa985e1570c60800000000000000
+      internalID: 7784280527232211304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 15
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd30b5f6a30f71f0800000000000000
+      internalID: -1045112572905243150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 31
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d427476df56b66de0800000000000000
+      internalID: -1340183316360039859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 23
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf9b16d4c44c2ac0800000000000000
+      internalID: -3878649566876426308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 35
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1f8f50ff8852cc0800000000000000
+      internalID: -3736429686935719463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 23
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca896f626c2ac270800000000000000
+      internalID: 8271472466906942150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 18
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea629924cb25d0e30800000000000000
+      internalID: 4471320973573433006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 13
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec31eefe03c476e0800000000000000
+      internalID: -1840631878514557719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 16
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2787f27c0b0f3370800000000000000
+      internalID: 8304368385990821676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 15
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0a1ddac25a882d0800000000000000
+      internalID: -3276187117598695213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 20
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb19f1917a5aa730800000000000000
+      internalID: 4011117861953674224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81f642474fe2b560800000000000000
+      internalID: 7328182633018880398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 14
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e1affd65901dc60800000000000000
+      internalID: 7841058694958292571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 15
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a351bf465e3017f0800000000000000
+      internalID: -643946206288850008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 20
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa47a3a600eadd720800000000000000
+      internalID: 2872643454137693354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 14
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f889cd12c21a9f0800000000000000
+      internalID: -459037163068551284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_swirl_64x64_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 21
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462c2b704cc343cb0800000000000000
+      internalID: -4885212883149733276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      snow_swirl_64x64_sheet_0: 6127360460835093160
+      snow_swirl_64x64_sheet_1: -7520336912675385745
+      snow_swirl_64x64_sheet_10: 5641987966680978618
+      snow_swirl_64x64_sheet_11: 142890824367539193
+      snow_swirl_64x64_sheet_12: 4724776076589340921
+      snow_swirl_64x64_sheet_13: 2670986860009964595
+      snow_swirl_64x64_sheet_14: -8072988094909658789
+      snow_swirl_64x64_sheet_15: -7364321083800209837
+      snow_swirl_64x64_sheet_16: -7965550987266712056
+      snow_swirl_64x64_sheet_17: -7671461315763455718
+      snow_swirl_64x64_sheet_18: -3352894004270649032
+      snow_swirl_64x64_sheet_19: 85741699872140225
+      snow_swirl_64x64_sheet_2: 2667607267606266441
+      snow_swirl_64x64_sheet_20: 4227382666241973212
+      snow_swirl_64x64_sheet_21: 8295297116016366607
+      snow_swirl_64x64_sheet_22: 1362352076843496227
+      snow_swirl_64x64_sheet_23: 1128632057548334288
+      snow_swirl_64x64_sheet_24: 8297121096121065977
+      snow_swirl_64x64_sheet_25: 9103478370784886899
+      snow_swirl_64x64_sheet_26: -1297914026611671395
+      snow_swirl_64x64_sheet_27: -6561896279011744268
+      snow_swirl_64x64_sheet_28: 7784280527232211304
+      snow_swirl_64x64_sheet_29: -1045112572905243150
+      snow_swirl_64x64_sheet_3: 7149043981252458004
+      snow_swirl_64x64_sheet_30: -1340183316360039859
+      snow_swirl_64x64_sheet_31: -3878649566876426308
+      snow_swirl_64x64_sheet_32: -3736429686935719463
+      snow_swirl_64x64_sheet_33: 8271472466906942150
+      snow_swirl_64x64_sheet_34: 4471320973573433006
+      snow_swirl_64x64_sheet_35: -1840631878514557719
+      snow_swirl_64x64_sheet_36: 8304368385990821676
+      snow_swirl_64x64_sheet_37: -3276187117598695213
+      snow_swirl_64x64_sheet_38: 4011117861953674224
+      snow_swirl_64x64_sheet_39: 7328182633018880398
+      snow_swirl_64x64_sheet_4: 6037598325856219116
+      snow_swirl_64x64_sheet_40: 7841058694958292571
+      snow_swirl_64x64_sheet_41: -643946206288850008
+      snow_swirl_64x64_sheet_42: 2872643454137693354
+      snow_swirl_64x64_sheet_43: -459037163068551284
+      snow_swirl_64x64_sheet_44: -4885212883149733276
+      snow_swirl_64x64_sheet_5: 1462125055034849427
+      snow_swirl_64x64_sheet_6: 2990474916244732749
+      snow_swirl_64x64_sheet_7: 5601438086420542046
+      snow_swirl_64x64_sheet_8: 7773806109688925233
+      snow_swirl_64x64_sheet_9: 295959362310591822
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

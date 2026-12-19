@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: db787ae124159334098145c849c36661
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6958288845678511703
+    second: ice_spikes_64x64_sheet_0
+  - first:
+      213: -1775008672229012420
+    second: ice_spikes_64x64_sheet_1
+  - first:
+      213: 6509698604649017019
+    second: ice_spikes_64x64_sheet_2
+  - first:
+      213: -18264260947466439
+    second: ice_spikes_64x64_sheet_3
+  - first:
+      213: -328788762256153376
+    second: ice_spikes_64x64_sheet_4
+  - first:
+      213: 2451701807105997124
+    second: ice_spikes_64x64_sheet_5
+  - first:
+      213: 7594216123511472696
+    second: ice_spikes_64x64_sheet_6
+  - first:
+      213: -6779595705676198060
+    second: ice_spikes_64x64_sheet_7
+  - first:
+      213: -5494807372355764367
+    second: ice_spikes_64x64_sheet_8
+  - first:
+      213: 7097809247862877572
+    second: ice_spikes_64x64_sheet_9
+  - first:
+      213: -3316604396041689332
+    second: ice_spikes_64x64_sheet_10
+  - first:
+      213: -7224819597718309236
+    second: ice_spikes_64x64_sheet_11
+  - first:
+      213: 5215330270111480634
+    second: ice_spikes_64x64_sheet_12
+  - first:
+      213: 8272256106733858673
+    second: ice_spikes_64x64_sheet_13
+  - first:
+      213: 4262488887633409440
+    second: ice_spikes_64x64_sheet_14
+  - first:
+      213: -4797893646717929766
+    second: ice_spikes_64x64_sheet_15
+  - first:
+      213: 5172690855224190335
+    second: ice_spikes_64x64_sheet_16
+  - first:
+      213: -325167959428415365
+    second: ice_spikes_64x64_sheet_17
+  - first:
+      213: -5202521807447130544
+    second: ice_spikes_64x64_sheet_18
+  - first:
+      213: 2582358327552884304
+    second: ice_spikes_64x64_sheet_19
+  - first:
+      213: -4032817705200485873
+    second: ice_spikes_64x64_sheet_20
+  - first:
+      213: -3929659288018024638
+    second: ice_spikes_64x64_sheet_21
+  - first:
+      213: 708741410377513646
+    second: ice_spikes_64x64_sheet_22
+  - first:
+      213: 348376301665256219
+    second: ice_spikes_64x64_sheet_23
+  - first:
+      213: -1656182806589685924
+    second: ice_spikes_64x64_sheet_24
+  - first:
+      213: -1020328688534408840
+    second: ice_spikes_64x64_sheet_25
+  - first:
+      213: 1807757000114721950
+    second: ice_spikes_64x64_sheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 3
+        width: 57
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7560b3ba6dec09060800000000000000
+      internalID: 6958288845678511703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 0
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c4d8a5407ed57e0800000000000000
+      internalID: -1775008672229012420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 4
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbee5fc1468175a50800000000000000
+      internalID: 6509698604649017019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 4
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937242e50cc1fbff0800000000000000
+      internalID: -18264260947466439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 0
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4e49bdc58ef6bf0800000000000000
+      internalID: -328788762256153376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4497cbbcdc1360220800000000000000
+      internalID: 2451701807105997124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 5
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83202751453146960800000000000000
+      internalID: 7594216123511472696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f086220a90ae1a0800000000000000
+      internalID: -6779595705676198060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 5
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f798dbec58eb3b0800000000000000
+      internalID: -5494807372355764367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 5
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d6956b7eb708260800000000000000
+      internalID: 7097809247862877572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07af69bfdd09f1d0800000000000000
+      internalID: -3316604396041689332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 5
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8638b7cad84cbb90800000000000000
+      internalID: -7224819597718309236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 5
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b3658af33906840800000000000000
+      internalID: 5215330270111480634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f6decc915fcc270800000000000000
+      internalID: 8272256106733858673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 5
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a570764f07672b30800000000000000
+      internalID: 4262488887633409440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 5
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6364d06257a6db0800000000000000
+      internalID: -4797893646717929766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75ac8e3de619c740800000000000000
+      internalID: 5172690855224190335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 5
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b704ee5b675cc7bf0800000000000000
+      internalID: -325167959428415365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 5
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ef3e2fafdecc7b0800000000000000
+      internalID: -5202521807447130544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 0
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ebf8c873166d320800000000000000
+      internalID: 2582358327552884304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 5
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a7e95f9ad8808c0800000000000000
+      internalID: -4032817705200485873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 5
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2470f51a2bb0779c0800000000000000
+      internalID: -3929659288018024638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 0
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa3923ce84f5d900800000000000000
+      internalID: 708741410377513646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 5
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b130cec866ea5d400800000000000000
+      internalID: 348376301665256219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 5
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fbc12238e0409e0800000000000000
+      internalID: -1656182806589685924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 0
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87134c5b67017d1f0800000000000000
+      internalID: -1020328688534408840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_spikes_64x64_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 5
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e945018e961761910800000000000000
+      internalID: 1807757000114721950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ice_spikes_64x64_sheet_0: 6958288845678511703
+      ice_spikes_64x64_sheet_1: -1775008672229012420
+      ice_spikes_64x64_sheet_10: -3316604396041689332
+      ice_spikes_64x64_sheet_11: -7224819597718309236
+      ice_spikes_64x64_sheet_12: 5215330270111480634
+      ice_spikes_64x64_sheet_13: 8272256106733858673
+      ice_spikes_64x64_sheet_14: 4262488887633409440
+      ice_spikes_64x64_sheet_15: -4797893646717929766
+      ice_spikes_64x64_sheet_16: 5172690855224190335
+      ice_spikes_64x64_sheet_17: -325167959428415365
+      ice_spikes_64x64_sheet_18: -5202521807447130544
+      ice_spikes_64x64_sheet_19: 2582358327552884304
+      ice_spikes_64x64_sheet_2: 6509698604649017019
+      ice_spikes_64x64_sheet_20: -4032817705200485873
+      ice_spikes_64x64_sheet_21: -3929659288018024638
+      ice_spikes_64x64_sheet_22: 708741410377513646
+      ice_spikes_64x64_sheet_23: 348376301665256219
+      ice_spikes_64x64_sheet_24: -1656182806589685924
+      ice_spikes_64x64_sheet_25: -1020328688534408840
+      ice_spikes_64x64_sheet_26: 1807757000114721950
+      ice_spikes_64x64_sheet_3: -18264260947466439
+      ice_spikes_64x64_sheet_4: -328788762256153376
+      ice_spikes_64x64_sheet_5: 2451701807105997124
+      ice_spikes_64x64_sheet_6: 7594216123511472696
+      ice_spikes_64x64_sheet_7: -6779595705676198060
+      ice_spikes_64x64_sheet_8: -5494807372355764367
+      ice_spikes_64x64_sheet_9: 7097809247862877572
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 04ad1efdf3ed3324bb2b0bd6ef353db1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1519384643097792080
+    second: acid_puddle_64x64_sheet_0
+  - first:
+      213: -3500566177177045042
+    second: acid_puddle_64x64_sheet_1
+  - first:
+      213: 8323080309628407131
+    second: acid_puddle_64x64_sheet_2
+  - first:
+      213: -958895782279359725
+    second: acid_puddle_64x64_sheet_3
+  - first:
+      213: 5491170067952595136
+    second: acid_puddle_64x64_sheet_4
+  - first:
+      213: 6220401728191526262
+    second: acid_puddle_64x64_sheet_5
+  - first:
+      213: 2950923780130580025
+    second: acid_puddle_64x64_sheet_6
+  - first:
+      213: -6579019459306539819
+    second: acid_puddle_64x64_sheet_7
+  - first:
+      213: 2963160089877346866
+    second: acid_puddle_64x64_sheet_8
+  - first:
+      213: 4091795709256135141
+    second: acid_puddle_64x64_sheet_9
+  - first:
+      213: -9199773039349749716
+    second: acid_puddle_64x64_sheet_10
+  - first:
+      213: 2031718967015433984
+    second: acid_puddle_64x64_sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1f8f697bf0aeae0800000000000000
+      internalID: -1519384643097792080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 3
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec77d90db9d7b6fc0800000000000000
+      internalID: -3500566177177045042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 3
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d037ca175818370800000000000000
+      internalID: 8323080309628407131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 3
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3135e90dd5151b2f0800000000000000
+      internalID: -958895782279359725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 3
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c07295551e843c40800000000000000
+      internalID: 5491170067952595136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 3
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675f4192a6e435650800000000000000
+      internalID: 6220401728191526262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 3
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936afe91b89c3f820800000000000000
+      internalID: 2950923780130580025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 3
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4b6ada8a0a2b4a0800000000000000
+      internalID: -6579019459306539819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 3
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23af0c9f6624f1920800000000000000
+      internalID: 2963160089877346866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 3
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1fdafa48af8c830800000000000000
+      internalID: 4091795709256135141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 3
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28a757c927d35080800000000000000
+      internalID: -9199773039349749716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_puddle_64x64_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 3
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007e060d2ad123c10800000000000000
+      internalID: 2031718967015433984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      acid_puddle_64x64_sheet_0: -1519384643097792080
+      acid_puddle_64x64_sheet_1: -3500566177177045042
+      acid_puddle_64x64_sheet_10: -9199773039349749716
+      acid_puddle_64x64_sheet_11: 2031718967015433984
+      acid_puddle_64x64_sheet_2: 8323080309628407131
+      acid_puddle_64x64_sheet_3: -958895782279359725
+      acid_puddle_64x64_sheet_4: 5491170067952595136
+      acid_puddle_64x64_sheet_5: 6220401728191526262
+      acid_puddle_64x64_sheet_6: 2950923780130580025
+      acid_puddle_64x64_sheet_7: -6579019459306539819
+      acid_puddle_64x64_sheet_8: 2963160089877346866
+      acid_puddle_64x64_sheet_9: 4091795709256135141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

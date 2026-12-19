@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 7eb03968502adde458657d5d27164cc3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1588275070825897740
+    second: acid_drip_64x64_sheet_0
+  - first:
+      213: -4089540612793145471
+    second: acid_drip_64x64_sheet_1
+  - first:
+      213: 1929271832903935032
+    second: acid_drip_64x64_sheet_2
+  - first:
+      213: 1690430860577793249
+    second: acid_drip_64x64_sheet_3
+  - first:
+      213: -69229480837847872
+    second: acid_drip_64x64_sheet_4
+  - first:
+      213: -7170328825619503748
+    second: acid_drip_64x64_sheet_5
+  - first:
+      213: 1182347511541330338
+    second: acid_drip_64x64_sheet_6
+  - first:
+      213: 9114647109133071351
+    second: acid_drip_64x64_sheet_7
+  - first:
+      213: -6455463959595791158
+    second: acid_drip_64x64_sheet_8
+  - first:
+      213: 7605875817358821861
+    second: acid_drip_64x64_sheet_9
+  - first:
+      213: 2408221027199728924
+    second: acid_drip_64x64_sheet_10
+  - first:
+      213: -3797116219708953765
+    second: acid_drip_64x64_sheet_11
+  - first:
+      213: 4763518843070220564
+    second: acid_drip_64x64_sheet_12
+  - first:
+      213: -2113329015877407392
+    second: acid_drip_64x64_sheet_13
+  - first:
+      213: 2058087851835320532
+    second: acid_drip_64x64_sheet_14
+  - first:
+      213: 6333050508728755202
+    second: acid_drip_64x64_sheet_15
+  - first:
+      213: 8502565096296587929
+    second: acid_drip_64x64_sheet_16
+  - first:
+      213: -8736640885047632842
+    second: acid_drip_64x64_sheet_17
+  - first:
+      213: -5738873220066485889
+    second: acid_drip_64x64_sheet_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 53
+        width: 40
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f9f2a03cfaa0610800000000000000
+      internalID: 1588275070825897740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1
+        width: 352
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1876eefda780f37c0800000000000000
+      internalID: -4089540612793145471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 51
+        width: 40
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834e763a28626ca10800000000000000
+      internalID: 1929271832903935032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 50
+        width: 40
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4e81259ed957710800000000000000
+      internalID: 1690430860577793249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 49
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4ecaa672c0a0ff0800000000000000
+      internalID: -69229480837847872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 48
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75a4325cefdd7c90800000000000000
+      internalID: -7170328825619503748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 54
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1fc722cca886010800000000000000
+      internalID: 1182347511541330338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1
+        width: 24
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3fae8114bbd7e70800000000000000
+      internalID: 9114647109133071351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 54
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accc4f33bb59966a0800000000000000
+      internalID: -6455463959595791158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 54
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9086b12cf7d8960800000000000000
+      internalID: 7605875817358821861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 54
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1dbdd2d348bb6120800000000000000
+      internalID: 2408221027199728924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 54
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5baf598aeeed4bc0800000000000000
+      internalID: -3797116219708953765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 54
+        width: 40
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419841a462b6b1240800000000000000
+      internalID: 4763518843070220564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 1
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06de91bf472fba2e0800000000000000
+      internalID: -2113329015877407392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8e03d3ffbcf8c10800000000000000
+      internalID: 2058087851835320532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204626d32e383e750800000000000000
+      internalID: 6333050508728755202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992a46418ed2ff570800000000000000
+      internalID: 8502565096296587929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 8
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cd49c576731c680800000000000000
+      internalID: -8736640885047632842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acid_drip_64x64_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f795fe2563d6b50b0800000000000000
+      internalID: -5738873220066485889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      acid_drip_64x64_sheet_0: 1588275070825897740
+      acid_drip_64x64_sheet_1: -4089540612793145471
+      acid_drip_64x64_sheet_10: 2408221027199728924
+      acid_drip_64x64_sheet_11: -3797116219708953765
+      acid_drip_64x64_sheet_12: 4763518843070220564
+      acid_drip_64x64_sheet_13: -2113329015877407392
+      acid_drip_64x64_sheet_14: 2058087851835320532
+      acid_drip_64x64_sheet_15: 6333050508728755202
+      acid_drip_64x64_sheet_16: 8502565096296587929
+      acid_drip_64x64_sheet_17: -8736640885047632842
+      acid_drip_64x64_sheet_18: -5738873220066485889
+      acid_drip_64x64_sheet_2: 1929271832903935032
+      acid_drip_64x64_sheet_3: 1690430860577793249
+      acid_drip_64x64_sheet_4: -69229480837847872
+      acid_drip_64x64_sheet_5: -7170328825619503748
+      acid_drip_64x64_sheet_6: 1182347511541330338
+      acid_drip_64x64_sheet_7: 9114647109133071351
+      acid_drip_64x64_sheet_8: -6455463959595791158
+      acid_drip_64x64_sheet_9: 7605875817358821861
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
