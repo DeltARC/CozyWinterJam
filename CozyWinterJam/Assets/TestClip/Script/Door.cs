@@ -15,7 +15,7 @@ public class Door : MonoBehaviour
     {
         if(canClip.IsActivate == true)
         {
-            transform.Translate(Vector3.down * speed * Time.deltaTime);
+            Destroy(gameObject);
         }
     }
 
