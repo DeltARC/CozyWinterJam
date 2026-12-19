@@ -36,6 +36,8 @@ public class PlayerMovements : MonoBehaviour
     [SerializeField] private SpriteRenderer playerSprite;
     [SerializeField] private GameObject walkFX;
     [SerializeField] private float walkFXInterval = 0.15f;
+    [SerializeField] private int maxJumps = 2;
+    private int jumpsRemaining = 2;
 
     private float walkFXTimer;
 
@@ -138,23 +140,31 @@ public class PlayerMovements : MonoBehaviour
             return;
         }
 
-        if (IsGrounded() || coyoteTimer > 0f)
+        if (isTouchingWall && !isGrounded)
         {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
-            rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-            jumpBufferCounter = 0f;
-            coyoteTimer = 0f;
-            jumpSound.Play();
-            SpawnJumpFX();
-        }
-        else if (isTouchingWall)
-        {
-            rb.linearVelocity = new Vector2(wallJumpDirection * wallJumpHorizontalForce, jumpForce);
+            rb.linearVelocity = new Vector2(
+                wallJumpDirection * wallJumpHorizontalForce,
+                jumpForce);
+
             isTouchingWall = false;
             wallJumpControlLockTimer = wallJumpControlLockDuration;
             jumpBufferCounter = 0f;
+
             jumpSound.Play();
             SpawnWallJumpFX();
+        }
+        else if (jumpsRemaining > 0)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
+            rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+
+            jumpsRemaining--;
+            isGrounded = false;
+            jumpBufferCounter = 0f;
+            coyoteTimer = 0f;
+
+            jumpSound.Play();
+            SpawnJumpFX();
         }
     }
 
@@ -168,6 +178,11 @@ public class PlayerMovements : MonoBehaviour
         if (coyoteTimer > 0f)
         {
             coyoteTimer -= Time.deltaTime;
+
+            if (coyoteTimer <= 0f && !isGrounded)
+            {
+                jumpsRemaining = Mathf.Min(jumpsRemaining, maxJumps - 1);
+            }
         }
     }
 
@@ -195,13 +210,16 @@ public class PlayerMovements : MonoBehaviour
 
     private void UpdateCollisionContacts(Collision2D collision)
     {
-        bool isGround = collision.gameObject.CompareTag("Ground");
+        bool isGround = collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Wall");
+
         for (int i = 0; i < collision.contactCount; i++)
         {
             Vector2 normal = collision.GetContact(i).normal;
-            if (isGround && normal.y > 0.5f)
+
+            if (isGround && normal.y > 0.5f && rb.linearVelocity.y <= 0.01f)
             {
                 isGrounded = true;
+                jumpsRemaining = maxJumps;
                 coyoteTimer = coyoteTime;
             }
 
@@ -215,10 +233,10 @@ public class PlayerMovements : MonoBehaviour
 
     private void OnCollisionExit2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Ground"))
+        if (collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Wall"))
         {
             isGrounded = false;
-            coyoteTimer = coyoteTime;
+         
         }
 
         isTouchingWall = false;
