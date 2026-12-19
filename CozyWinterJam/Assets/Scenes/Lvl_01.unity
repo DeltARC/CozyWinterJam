@@ -450,7 +450,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2544,7 +2544,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4205,7 +4205,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5627,7 +5627,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6570,7 +6570,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -9541,7 +9541,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -14036,7 +14036,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -14407,7 +14407,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -15011,7 +15011,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -15694,7 +15694,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -19698,7 +19698,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -19767,10 +19767,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17a1bdb0e26d01642bf812500136b33f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnowflakesSpawner
-  spawnRate: 0.33
+  spawnRate: 0.03
   snowflakePrefab: {fileID: 1741100180852111124, guid: 2a895b3d3011edb4394de47bcbcf73c8, type: 3}
-  lifetime: 12
-  spawnZ: 7
+  lifetime: 45
+  spawnZ: -7
 --- !u!1001 &1824693000
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22426,7 +22426,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1968069521939480185, guid: 8984581dc7dc04a4a9dce7ebb561b160, type: 3}
+  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

@@ -9233,6 +9233,54 @@ PrefabInstance:
       propertyPath: m_Name
       value: Towers (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1377942624666019876, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 1851584348677426771, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 2969716794341408350, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 5464562614904106418, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 5707633545409310829, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 5868250734428662592, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 7070443008454073571, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 7719952196201323355, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 7815352070400668778, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 8423717173797852591, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 8462541195368113005, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+    - target: {fileID: 8976691094774414476, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
     - target: {fileID: 9038853428114382650, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
       propertyPath: m_LocalPosition.x
       value: 25.1
