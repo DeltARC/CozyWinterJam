@@ -6,6 +6,7 @@ public class DarkZone : MonoBehaviour
     [SerializeField] private SpriteRenderer sprite;
     [SerializeField] private float fadeDuration = 1.5f;
     [SerializeField] CanClip canClip;
+    [SerializeField] private AudioSource darknessSound;
 
     void Update()
     {
@@ -33,11 +34,13 @@ public class DarkZone : MonoBehaviour
                 1f, 0f, timer / fadeDuration);
 
             sprite.color = color;
+            darknessSound.Play();
 
             yield return null;
         }
 
         gameObject.SetActive(false);
+
     }
 }
 

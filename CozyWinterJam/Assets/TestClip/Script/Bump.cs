@@ -4,6 +4,7 @@ public class Bump : MonoBehaviour
 {
     [SerializeField] private int bumpForce = 15;
     [SerializeField] Animator animator;
+    [SerializeField] AudioSource bouing;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -23,6 +24,7 @@ public class Bump : MonoBehaviour
         {
             collision.rigidbody.AddForce( Vector2.up * bumpForce, ForceMode2D.Impulse);
             animator.Play("Bumper", 0, 0f);
+            bouing.Play();
         }
     }
 }
