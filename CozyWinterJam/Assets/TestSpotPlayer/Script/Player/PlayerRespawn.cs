@@ -24,26 +24,71 @@ public class PlayerRespawn : MonoBehaviour
         
     }
 
+    private bool isRespawning;
+
     public void Respawn()
     {
+        if (isRespawning) return;
+
+        isRespawning = true;
+
         StartCoroutine(RespawnCoroutine());
+    }
+    public void RespawnFire()
+    {
+        if (isRespawning) return;
+
+        isRespawning = true;
+
+        StartCoroutine(RespawnCoroutineFire());
     }
 
     IEnumerator RespawnCoroutine()
     {
         yield return new WaitForSeconds(1f);
-        BlackScreen.SetActive(true);   
-        pnjRestart.RespawnPnj();
-        StartCoroutine(RespawnTransition());
 
+        BlackScreen.SetActive(true);
+        pnjRestart.RespawnPnj();
+
+        StartCoroutine(RespawnTransition());
     }
 
     IEnumerator RespawnTransition()
     {
         yield return new WaitForSeconds(1f);
+
         transform.position = checkPointPosition;
         cable.SetActive(false);
         BlackScreen.SetActive(false);
         getClip.IHaveClip = false;
+
+        isRespawning = false;
+    }
+
+
+    IEnumerator RespawnCoroutineFire()
+    {
+        yield return new WaitForSeconds(0.2f);
+
+        isRespawning = true;
+        StartCoroutine(RespawnFires());
+    }
+
+    IEnumerator RespawnFires()
+    {
+        yield return new WaitForSeconds(0.2f);
+
+        BlackScreen.SetActive(true);
+        pnjRestart.RespawnPnj();
+
+        yield return new WaitForSeconds(1f);
+
+        transform.position = checkPointPosition;
+        cable.SetActive(false);
+        getClip.IHaveClip = false;
+
+        BlackScreen.SetActive(false);
+
+        isRespawning = false;
     }
 }
