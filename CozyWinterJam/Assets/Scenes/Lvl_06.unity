@@ -31280,7 +31280,7 @@ MonoBehaviour:
   spawnRate: 0.03
   snowflakePrefab: {fileID: 1741100180852111124, guid: 2a895b3d3011edb4394de47bcbcf73c8, type: 3}
   lifetime: 45
-  spawnZ: -7
+  spawnZ: -9.5
 --- !u!1 &1831211465
 GameObject:
   m_ObjectHideFlags: 0

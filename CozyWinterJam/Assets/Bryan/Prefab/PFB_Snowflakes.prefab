@@ -197,4 +197,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Snowflakes
   speed: 1
-  lifetime: 15
+  lifetime: 30

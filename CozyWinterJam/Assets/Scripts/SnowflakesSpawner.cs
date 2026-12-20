@@ -14,7 +14,7 @@ public class SnowflakesSpawner : MonoBehaviour
 
     private void SpawnSnowflake()
     {
-        float xPosition = Random.Range(-100f, -10f);
+        float xPosition = Random.Range(-100f, 100f);
         Vector3 spawnPosition = new Vector3(xPosition, 20f, spawnZ);
         GameObject snowflake = Instantiate(snowflakePrefab, spawnPosition, Quaternion.identity);
         Destroy(snowflake, lifetime);
