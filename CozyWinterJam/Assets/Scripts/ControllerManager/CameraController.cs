@@ -28,6 +28,7 @@ public class CameraController : MonoBehaviour
     private Vector2 lookAheadVelocity;
 
     private Rigidbody2D targetRb;
+    private PlayerMovements targetMovement;
     private InputAction lookDownAction;
 
     private void Awake()
@@ -61,7 +62,10 @@ public class CameraController : MonoBehaviour
     private void Start()
     {
         if (target != null)
+        {
             targetRb = target.GetComponent<Rigidbody2D>();
+            targetMovement = target.GetComponent<PlayerMovements>();
+        }
     }
 
     private void LateUpdate()
@@ -76,7 +80,12 @@ public class CameraController : MonoBehaviour
         // Calcul du Look Ahead
         Vector2 targetLookAhead = Vector2.zero;
 
-        if (Mathf.Abs(targetVelocity.x) > velocityThreshold)
+        if (targetMovement != null)
+        {
+            targetLookAhead.x =
+                (targetMovement.IsFacingLeft ? -1f : 1f) * horizontalLookAhead;
+        }
+        else if (Mathf.Abs(targetVelocity.x) > velocityThreshold)
         {
             targetLookAhead.x =
                 Mathf.Sign(targetVelocity.x) * horizontalLookAhead;

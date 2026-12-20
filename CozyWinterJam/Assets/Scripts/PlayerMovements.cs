@@ -47,6 +47,8 @@ public class PlayerMovements : MonoBehaviour
 
     private float walkFXTimer;
 
+    public bool IsFacingLeft => playerSprite != null && playerSprite.flipX;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
