@@ -34,4 +34,9 @@ public class MainMenuManager : MonoBehaviour
         QuitButton.SetActive(true);
         OptionsMenu.SetActive(false);
     }
+
+     public void ReturnMainMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
+    }
 }
