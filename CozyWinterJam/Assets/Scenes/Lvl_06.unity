@@ -6808,7 +6808,7 @@ PrefabInstance:
     - target: {fileID: 5578317330826508120, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
       propertyPath: GiftSound
       value: 
-      objectReference: {fileID: 731720615}
+      objectReference: {fileID: 729096062}
     - target: {fileID: 5578317330826508120, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
       propertyPath: starMaterial
       value: 
@@ -11677,11 +11677,11 @@ PrefabInstance:
     - target: {fileID: 5578317330826508120, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
       propertyPath: confetti
       value: 
-      objectReference: {fileID: 1040344809}
+      objectReference: {fileID: 980074516}
     - target: {fileID: 5578317330826508120, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
       propertyPath: GiftSound
       value: 
-      objectReference: {fileID: 731720615}
+      objectReference: {fileID: 1655020319}
     - target: {fileID: 5578317330826508120, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
       propertyPath: starMaterial
       value: 
@@ -13774,10 +13774,10 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1427388141117778051, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
   m_PrefabInstance: {fileID: 334479891}
   m_PrefabAsset: {fileID: 0}
---- !u!82 &731720615 stripped
+--- !u!82 &729096062 stripped
 AudioSource:
-  m_CorrespondingSourceObject: {fileID: 133970497381406078, guid: 2a2bcf52b456e094cba38121e9249831, type: 3}
-  m_PrefabInstance: {fileID: 1835288709}
+  m_CorrespondingSourceObject: {fileID: 3817092830744231019, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
+  m_PrefabInstance: {fileID: 334479891}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &733257900
 PrefabInstance:
@@ -30090,6 +30090,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 414722075617437825, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
   m_PrefabInstance: {fileID: 599565863}
   m_PrefabAsset: {fileID: 0}
+--- !u!82 &1655020319 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 3817092830744231019, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
+  m_PrefabInstance: {fileID: 599565863}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1665043127
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -37857,7 +37862,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 52b3a2d910680814a9ca2ddbbfe9a0b5, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
