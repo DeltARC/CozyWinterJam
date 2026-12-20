@@ -8724,7 +8724,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 692637583121039282, guid: 16dcf1fd450e4b5478fe9279be29f336, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 987406084428390484, guid: 16dcf1fd450e4b5478fe9279be29f336, type: 3}
       propertyPath: m_LocalPosition.x
@@ -21305,6 +21305,7 @@ MonoBehaviour:
   target: {fileID: 453740722}
   smoothTime: 0.25
   yOffset: 1
+  lookDownDistance: 3
   horizontalLookAhead: 0.33
   verticalLookAhead: 0
   lookAheadSmoothTime: 0.3

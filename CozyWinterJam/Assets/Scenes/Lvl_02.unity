@@ -638,7 +638,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4746234017428344505, guid: b2e08f63704cc4843abb0d709bf9ec78, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -22294,6 +22294,7 @@ MonoBehaviour:
   target: {fileID: 453740722}
   smoothTime: 0.25
   yOffset: 1
+  lookDownDistance: 3
   horizontalLookAhead: 0.33
   verticalLookAhead: 0.33
   lookAheadSmoothTime: 0.3
