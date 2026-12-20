@@ -279,6 +279,14 @@ public class PlayerMovements : MonoBehaviour
         isGrounded = false;
     }
 
+    public void ApplyBumpVelocity(Vector2 velocity, float controlLockDuration)
+    {
+        rb.linearVelocity = velocity;
+        wallJumpControlLockTimer = Mathf.Max(
+            wallJumpControlLockTimer,
+            controlLockDuration);
+    }
+
     void Footsteps()
     {
         if (isGrounded && Mathf.Abs(rb.linearVelocity.x) > 0.05f)
