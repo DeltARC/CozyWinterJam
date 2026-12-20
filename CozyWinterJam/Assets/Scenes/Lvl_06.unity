@@ -4092,7 +4092,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3350835308907161987, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_text
-      value: 8
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 4553430481790285632, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
@@ -5966,7 +5966,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 414722075617437825, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -28.34
+      value: -28.85
       objectReference: {fileID: 0}
     - target: {fileID: 414722075617437825, guid: 1cfb81bfb4c4f9d40817222a65254350, type: 3}
       propertyPath: m_LocalPosition.y
@@ -17544,7 +17544,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: twinklingStarsQuota
-      value: 8
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: StreetRamp.Array.size
