@@ -17091,6 +17091,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1273354577}
+  - component: {fileID: 1273354578}
   m_Layer: 0
   m_Name: Background
   m_TagString: Untagged
@@ -17138,6 +17139,20 @@ Transform:
   - {fileID: 88144945}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1273354578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1273354576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c40be81f8f1e0a49a2b7653bcdc3303, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Parallax
+  player: {fileID: 453740722}
+  parallaxFactor: 1
 --- !u!4 &1277633226 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4237670273053896597, guid: 8383af6f2ad611141bfa058739124b65, type: 3}
@@ -25465,6 +25480,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1935048444}
+  - component: {fileID: 1935048445}
   m_Layer: 0
   m_Name: Towers
   m_TagString: Untagged
@@ -25499,6 +25515,20 @@ Transform:
   - {fileID: 19923797}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1935048445
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935048443}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c40be81f8f1e0a49a2b7653bcdc3303, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Parallax
+  player: {fileID: 453740722}
+  parallaxFactor: 0.325
 --- !u!1 &1945733128
 GameObject:
   m_ObjectHideFlags: 0

@@ -10597,8 +10597,30 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1363730044899354742, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 668907211}
   m_SourcePrefab: {fileID: 100100000, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+--- !u!1 &668907210 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1363730044899354742, guid: e0d342a03e1cfb44db3ebc3aff065bce, type: 3}
+  m_PrefabInstance: {fileID: 668907209}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &668907211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 668907210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c40be81f8f1e0a49a2b7653bcdc3303, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Parallax
+  player: {fileID: 453740722}
+  parallaxFactor: 0.325
 --- !u!1001 &670386994
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18853,6 +18875,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1273354577}
+  - component: {fileID: 1273354578}
   m_Layer: 0
   m_Name: Background
   m_TagString: Untagged
@@ -18894,6 +18917,20 @@ Transform:
   - {fileID: 142136618}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1273354578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1273354576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c40be81f8f1e0a49a2b7653bcdc3303, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Parallax
+  player: {fileID: 453740722}
+  parallaxFactor: 1
 --- !u!4 &1273955049 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4237670273053896597, guid: 8383af6f2ad611141bfa058739124b65, type: 3}
