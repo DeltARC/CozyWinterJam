@@ -28,6 +28,35 @@ public class CameraController : MonoBehaviour
     private Vector2 lookAheadVelocity;
 
     private Rigidbody2D targetRb;
+    private InputAction lookDownAction;
+
+    private void Awake()
+    {
+        lookDownAction = new InputAction("Look Down", InputActionType.Button);
+        lookDownAction.AddBinding("<Keyboard>/s");
+        lookDownAction.AddBinding("<Gamepad>/dpad/down");
+    }
+
+    private void OnEnable()
+    {
+        if (lookDownAction != null)
+            lookDownAction.Enable();
+    }
+
+    private void OnDisable()
+    {
+        if (lookDownAction != null)
+            lookDownAction.Disable();
+    }
+
+    private void OnDestroy()
+    {
+        if (lookDownAction != null)
+        {
+            lookDownAction.Dispose();
+            lookDownAction = null;
+        }
+    }
 
     private void Start()
     {
@@ -76,7 +105,7 @@ public class CameraController : MonoBehaviour
 
         float lookDown = 0f;
 
-        if (Keyboard.current != null && Keyboard.current.sKey.isPressed)
+        if (lookDownAction.IsPressed())
         {
             lookDown = lookDownDistance;
         }
