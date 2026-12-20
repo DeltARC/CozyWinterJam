@@ -11667,6 +11667,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1332401733}
     - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
+      propertyPath: cableSag
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: uIManager
       value: 
       objectReference: {fileID: 2140593860}
@@ -11786,6 +11790,10 @@ PrefabInstance:
       propertyPath: jumpForce
       value: 14
       objectReference: {fileID: 0}
+    - target: {fileID: 8013092427541024770, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
+      propertyPath: walkSound
+      value: 
+      objectReference: {fileID: 453740723}
     - target: {fileID: 8013092427541024770, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: footstepClips.Array.size
       value: 3

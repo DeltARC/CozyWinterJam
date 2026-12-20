@@ -11661,6 +11661,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1824380705}
     - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
+      propertyPath: cableSag
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: uIManager
       value: 
       objectReference: {fileID: 1888256199}
