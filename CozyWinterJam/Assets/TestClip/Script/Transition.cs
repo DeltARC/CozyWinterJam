@@ -9,6 +9,7 @@ public class Transition : MonoBehaviour
     [SerializeField] private Image blackScreen;
     [SerializeField] private float duration = 1.5f;
     [SerializeField] private TwinklingStars twinklingStars;
+    [SerializeField] AudioSource traineauSound;
     private bool isLevelTransitioning;
 
     private bool isTransitioning;
@@ -17,6 +18,7 @@ public class Transition : MonoBehaviour
     {
         traineau.gameObject.SetActive(false);
         StartCoroutine(FadeIn());
+        
     }
 
     public void NextLevel()
@@ -29,6 +31,7 @@ public class Transition : MonoBehaviour
 
     IEnumerator Transitionn()
     {
+        traineauSound.Play();
         traineau.gameObject.SetActive(true);
 
         float timer = 0f;
