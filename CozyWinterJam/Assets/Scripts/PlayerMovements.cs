@@ -36,6 +36,7 @@ public class PlayerMovements : MonoBehaviour
     [SerializeField] private SpriteRenderer playerSprite;
     [SerializeField] private GameObject walkFX;
     [SerializeField] private float walkFXInterval = 0.15f;
+    [SerializeField] private float walkFXZ = 0f;
     [SerializeField] private int maxJumps = 2;
     private int jumpsRemaining = 2;
     [SerializeField] private AudioSource walkSound;
@@ -104,6 +105,7 @@ public class PlayerMovements : MonoBehaviour
             {
                 Vector3 position = transform.position
                     + Vector3.down * groundFXOffset;
+                position.z = walkFXZ;
 
                 GameObject effect = Instantiate(
                     walkFX, position, Quaternion.identity);
