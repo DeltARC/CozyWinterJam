@@ -281,7 +281,7 @@ public class PlayerMovements : MonoBehaviour
         {
             if (!walkSound.isPlaying)
             {
-                walkSound.Play();
+                walkSound.PlayOneShot(walkSound.clip);
             }
         }
         else
