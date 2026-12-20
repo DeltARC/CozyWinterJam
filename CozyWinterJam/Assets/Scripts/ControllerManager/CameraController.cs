@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class CameraController : MonoBehaviour
 {
@@ -9,6 +10,7 @@ public class CameraController : MonoBehaviour
     [Header("Camera Movement")]
     [SerializeField] private float smoothTime = 0.25f;
     [SerializeField] private float yOffset = 1f;
+    [SerializeField] private float lookDownDistance = 3f;
 
     [Header("Look Ahead")]
     [SerializeField] private float horizontalLookAhead = 1.5f;
@@ -72,10 +74,17 @@ public class CameraController : MonoBehaviour
             lookAheadSmoothTime
         );
 
+        float lookDown = 0f;
+
+        if (Keyboard.current != null && Keyboard.current.sKey.isPressed)
+        {
+            lookDown = lookDownDistance;
+        }
+
         // Position souhaitée
         Vector3 targetPosition = new Vector3(
             target.position.x + currentLookAhead.x,
-            target.position.y + yOffset + currentLookAhead.y,
+            target.position.y + yOffset + currentLookAhead.y - lookDown,
             transform.position.z
         );
 
