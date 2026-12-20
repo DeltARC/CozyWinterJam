@@ -13720,13 +13720,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 342234818102385787, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
+      propertyPath: Priority
+      value: 75
+      objectReference: {fileID: 0}
+    - target: {fileID: 342234818102385787, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
+      propertyPath: m_Volume
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 1124353310948048549, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: Priority
-      value: 30
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 1124353310948048549, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: m_Volume
-      value: 0.158
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: cable
