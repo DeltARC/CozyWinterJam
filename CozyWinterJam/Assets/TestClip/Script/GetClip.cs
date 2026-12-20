@@ -216,8 +216,13 @@ public class GetClip : MonoBehaviour
     void TurnOnStreetLamp()
     {
         StartCoroutine(TurnOnStreetLampCoroutine());
-        IHaveClip = false;
-        cable.SetActive(false);
+
+        startObject = currentObject;
+        IHaveClip = true;
+        cable.SetActive(true);
+
+        UpdateCableLine(cableLine, transform.position,
+            startObject.transform.position);
     }
 
     IEnumerator TurnOnStreetLampCoroutine()
