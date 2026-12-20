@@ -4090,6 +4090,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3350835308907161987, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
+      propertyPath: m_text
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4553430481790285632, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AdditionalShaderChannelsFlag
       value: 25
@@ -4110,6 +4114,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 2140593860}
   m_SourcePrefab: {fileID: 100100000, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
+--- !u!114 &206114480 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 632745995907573167, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
+  m_PrefabInstance: {fileID: 206114479}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!4 &206188607 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6530208368471821821, guid: fd503d373ffa1dd418d7a5d2d21c6601, type: 3}
@@ -36112,7 +36127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 18921eef710791b4b890e92344bb0aa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
-  scoreText: {fileID: 0}
+  scoreText: {fileID: 206114480}
 --- !u!1 &2142823046
 GameObject:
   m_ObjectHideFlags: 0
