@@ -628,6 +628,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b2e08f63704cc4843abb0d709bf9ec78, type: 3}
+--- !u!114 &79213310 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7072332057444734002, guid: b2e08f63704cc4843abb0d709bf9ec78, type: 3}
+  m_PrefabInstance: {fileID: 79213309}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d66d18cc2905b641bc1aa352234b718, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Transition
 --- !u!1 &87439150 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6903139720906989524, guid: fd503d373ffa1dd418d7a5d2d21c6601, type: 3}
@@ -10999,6 +11010,10 @@ PrefabInstance:
       propertyPath: cable
       value: 
       objectReference: {fileID: 111413281}
+    - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
+      propertyPath: canvas
+      value: 
+      objectReference: {fileID: 79213310}
     - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: PereNoel
       value: 

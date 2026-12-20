@@ -115,8 +115,6 @@ public class GetClip : MonoBehaviour
 
     private IEnumerator TransitionToNextLevel()
     {
-        Debug.Log(canvas);
-        canvas.NextLevel();
         canvas.NextLevel();
         yield return new WaitForSeconds(3f);
         int activeBuildIndex = SceneManager.GetActiveScene().buildIndex;

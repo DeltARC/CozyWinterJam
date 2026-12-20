@@ -8,6 +8,8 @@ public class Transition : MonoBehaviour
     [SerializeField] private RectTransform traineau;
     [SerializeField] private Image blackScreen;
     [SerializeField] private float duration = 1.5f;
+    [SerializeField] private TwinklingStars twinklingStars;
+    private bool isLevelTransitioning;
 
     private bool isTransitioning;
 
@@ -49,8 +51,28 @@ public class Transition : MonoBehaviour
 
             yield return null;
         }
+        int activeBuildIndex = SceneManager.GetActiveScene().buildIndex;
+        int nextBuildIndex = activeBuildIndex + 1;
 
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        if (activeBuildIndex < 0 || nextBuildIndex >= SceneManager.sceneCountInBuildSettings)
+        {
+            Debug.LogError($"Cannot load the next level: no build scene follows '{SceneManager.GetActiveScene().name}'.", this);
+            isLevelTransitioning = false;
+            yield break;
+        }
+
+        if (blackScreen == null)
+        {
+            Debug.LogError("Assign the black screen GameObject in the GetClip Inspector.", this);
+            isLevelTransitioning = false;
+            yield break;
+        }
+
+        yield return new WaitForSeconds(1f);
+        twinklingStars.TwinklingStarsCount = 0;
+        SceneManager.LoadScene(nextBuildIndex);
+        isLevelTransitioning = false;
+
     }
 
     IEnumerator FadeIn()

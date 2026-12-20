@@ -13733,6 +13733,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 111413281}
     - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
+      propertyPath: canvas
+      value: 
+      objectReference: {fileID: 1888256200}
+    - target: {fileID: 4132491004091517198, guid: 8c79d1fb6164b3247b5a8b0e4f82c06f, type: 3}
       propertyPath: PereNoel
       value: 
       objectReference: {fileID: 1824380705}
@@ -25979,6 +25983,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 18921eef710791b4b890e92344bb0aa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
+--- !u!114 &1888256200 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7072332057444734002, guid: b2e08f63704cc4843abb0d709bf9ec78, type: 3}
+  m_PrefabInstance: {fileID: 79213309}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d66d18cc2905b641bc1aa352234b718, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Transition
 --- !u!1001 &1893996703
 PrefabInstance:
   m_ObjectHideFlags: 0
