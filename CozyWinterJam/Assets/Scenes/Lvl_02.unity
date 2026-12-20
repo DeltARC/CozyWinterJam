@@ -200,7 +200,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -688,7 +688,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 87439150}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
@@ -1021,7 +1021,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2338,7 +2338,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4297,7 +4297,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4712,7 +4712,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 432175140}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
@@ -5957,7 +5957,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -7162,7 +7162,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -10005,7 +10005,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -10303,7 +10303,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -15133,7 +15133,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -15597,7 +15597,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -16197,7 +16197,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -16248,9 +16248,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: b34f90983f8edda4c8ed7976a4b99faf, type: 3}
+  m_Resource: {fileID: 8300000, guid: fae142d346bac6a4780ab347d55870fb, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.056
+  m_Volume: 0.05
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -16678,7 +16678,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -21608,7 +21608,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -22383,7 +22383,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -25104,7 +25104,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2801409215071612346, guid: bbda451e57e2e904b90920d084b15905, type: 3}
+  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
