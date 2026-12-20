@@ -16,8 +16,6 @@ public class SettingsManager : MonoBehaviour
     void Start()
     {
         BuildResolutionDropdown();
-        volumeSlider.onValueChanged.AddListener(SetVolume);
-        resolutionDropdown.onValueChanged.AddListener(SetResolution);
         LoadSetting();
     }
 
@@ -29,39 +27,60 @@ public class SettingsManager : MonoBehaviour
 
     void LoadSetting()
     {
-        float volume = PlayerPrefs.GetFloat("Volume");
+        float volume = PlayerPrefs.GetFloat("Volume", 0f);
         SetVolume(volume);
-        int resolutionIndex = PlayerPrefs.GetInt("resolution");
+
+        if (resolutions.Count == 0) return;
+
+        int resolutionIndex = PlayerPrefs.GetInt(
+            "resolution", resolutions.Count - 1);
+
+        resolutionIndex = Mathf.Clamp(
+            resolutionIndex, 0, resolutions.Count - 1);
+
         SetResolution(resolutionIndex);
     }
 
     public void SetVolume(float value)
     {
         audioMixer.SetFloat("Volume", value);
-        volumeSlider.value = value;
+
+        volumeSlider.SetValueWithoutNotify(value);
+
         PlayerPrefs.SetFloat("Volume", value);
+        PlayerPrefs.Save();
     }
 
     void BuildResolutionDropdown()
     {
         resolutions.Clear();
+
         List<string> options = new List<string>();
+
         foreach (Resolution res in Screen.resolutions)
         {
-            if (resolutions.Exists(r => r.width == res.width && r.height == res.height)) continue;
+            if (resolutions.Exists(r => r.width == res.width
+                && r.height == res.height)) continue;
+
             resolutions.Add(res);
             options.Add(res.width + " x " + res.height);
         }
+
         resolutionDropdown.ClearOptions();
         resolutionDropdown.AddOptions(options);
     }
 
     public void SetResolution(int index)
     {
+        Debug.Log("Index sélectionné : " + index);
+
         Resolution res = resolutions[index];
-        Screen.SetResolution(res.width, res.height, Screen.fullScreen);
+
+        Debug.Log("Résolution demandée : " + res.width + " x " + res.height);
+
+        Screen.SetResolution(res.width, res.height, FullScreenMode.Windowed);
+
         resolutionDropdown.value = index;
-        Screen.fullScreen = true;
         PlayerPrefs.SetInt("resolution", index);
     }
 }
