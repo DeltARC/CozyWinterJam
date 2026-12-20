@@ -3,7 +3,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 [RequireComponent(typeof(AudioSource))]
-public class FloatingButtons : MonoBehaviour, IPointerEnterHandler, ISelectHandler
+public class FloatingButtons : MonoBehaviour, IPointerEnterHandler, IPointerDownHandler, ISelectHandler
 {
     [SerializeField, Min(0f)] private float amplitude = 6f;
     [SerializeField, Min(0f)] private float cyclesPerSecond = 0.6f;
@@ -53,6 +53,11 @@ public class FloatingButtons : MonoBehaviour, IPointerEnterHandler, ISelectHandl
     }
 
     public void OnPointerEnter(PointerEventData eventData)
+    {
+        PlayHoverSound();
+    }
+
+    public void OnPointerDown(PointerEventData eventData)
     {
         PlayHoverSound();
     }
