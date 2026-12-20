@@ -38,6 +38,11 @@ public class PlayerMovements : MonoBehaviour
     [SerializeField] private float walkFXInterval = 0.15f;
     [SerializeField] private int maxJumps = 2;
     private int jumpsRemaining = 2;
+    [SerializeField] private AudioSource walkSound;
+    [SerializeField] private AudioClip[] footstepClips;
+    [SerializeField] private float stepInterval = 0.3f;
+
+    private float stepTimer;
 
     private float walkFXTimer;
 
@@ -64,6 +69,7 @@ public class PlayerMovements : MonoBehaviour
         PlayerInput();
         Jump();
         UpdateJumpAnimation();
+        Footsteps();
     }
 
     private void FixedUpdate()
@@ -267,5 +273,20 @@ public class PlayerMovements : MonoBehaviour
         jumpsRemaining = maxJumps;
         coyoteTimer = 0f;
         isGrounded = false;
+    }
+
+    void Footsteps()
+    {
+        if (isGrounded && Mathf.Abs(rb.linearVelocity.x) > 0.05f)
+        {
+            if (!walkSound.isPlaying)
+            {
+                walkSound.Play();
+            }
+        }
+        else
+        {
+            walkSound.Stop();
+        }
     }
 }

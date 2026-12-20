@@ -36,7 +36,10 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float groundFXOffset = 0.3f;
     [SerializeField] private GameObject walkFX;
     [SerializeField] private float walkFXInterval = 0.15f;
-
+    [SerializeField] private AudioSource walkSound;
+    [SerializeField] private AudioClip[] footstepClips;
+    [SerializeField] private float stepInterval = 0.3f;
+    private float stepTimer;
     private float walkFXTimer;
 
 
@@ -64,6 +67,7 @@ public class PlayerMovement : MonoBehaviour
         PlayerInput();
         Jump();
         UpdateJumpAnimation();
+        Footsteps();
     }
 
     private void FixedUpdate()
@@ -238,6 +242,30 @@ public class PlayerMovement : MonoBehaviour
         SpriteRenderer sprite = effect.GetComponent<SpriteRenderer>();
 
         sprite.flipX = wallJumpDirection < 0;
+    }
+
+    void Footsteps()
+    {
+        if (isGrounded && Mathf.Abs(movement.x) > 0.1f)
+        {
+            stepTimer += Time.deltaTime;
+
+            if (stepTimer >= stepInterval)
+            {
+                stepTimer = 0f;
+
+                walkSound.pitch = Random.Range(0.9f, 1.1f);
+
+                AudioClip clip = footstepClips[
+                    Random.Range(0, footstepClips.Length)];
+
+                walkSound.PlayOneShot(clip);
+            }
+        }
+        else
+        {
+            stepTimer = 0f;
+        }
     }
 
 
