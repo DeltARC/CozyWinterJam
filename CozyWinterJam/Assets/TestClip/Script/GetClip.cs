@@ -11,6 +11,8 @@ using UnityEngine.SceneManagement;
 public class GetClip : MonoBehaviour
 {
     [SerializeField] GameObject cable;
+    [SerializeField, Min(2)] private int cableSegments = 20;
+    [SerializeField, Min(0f)] private float cableSag = 4f;
     public bool IHaveClip = false;
     [SerializeField] GameObject StreetLamp;
     [SerializeField] Sprite stars;
@@ -18,6 +20,7 @@ public class GetClip : MonoBehaviour
     [SerializeField] List<GameObject> StreetRamp;
     private InputSystem_Actions inputActions;
     private GameObject currentObject;
+    private LineRenderer cableLine;
     int rotationSpeed = 100;
     private GameObject startObject;
     [SerializeField] AudioSource clipSound;
@@ -38,6 +41,9 @@ public class GetClip : MonoBehaviour
     private void Awake()
     {
         inputActions = new InputSystem_Actions();
+        cableLine = cable.GetComponent<LineRenderer>();
+        cableSegments = Mathf.Max(2, cableSegments);
+        cableLine.positionCount = cableSegments + 1;
     }
 
     private void OnEnable()
@@ -60,8 +66,6 @@ public class GetClip : MonoBehaviour
         if (IHaveClip && startObject != null)
         {
             float distance = Vector3.Distance(transform.position,startObject.transform.position);
-            LineRenderer line = cable.GetComponent<LineRenderer>();
-
 
             if (distance > maxCableLength)
             {
@@ -70,12 +74,14 @@ public class GetClip : MonoBehaviour
                 startObject = null;
             }
         }
-        cable.GetComponent<LineRenderer>().SetPosition(0, transform.position);
+        if (cable.activeSelf && startObject != null)
+            UpdateCableLine(cableLine, transform.position, startObject.transform.position);
 
         if (IHaveClip && inputActions.Movement.Interact.WasPressedThisFrame())
             {
                if (currentObject != null && StreetRamp.Contains(currentObject) && currentObject != startObject)
                 {
+                    CreateConnectedCable();
                     TurnOnStreetLamp();
                     currentObject.GetComponent<SpriteRenderer>().sprite = stars;
                     currentObject.GetComponent<SpriteRenderer>().material = starMaterial;
@@ -97,7 +103,7 @@ public class GetClip : MonoBehaviour
             {
                     startObject = currentObject;
                     cable.SetActive(true);
-                    cable.GetComponent<LineRenderer>().SetPosition(1, currentObject.transform.position);
+                    UpdateCableLine(cableLine, transform.position, startObject.transform.position);
                     clipSound.Play();
                 }
             }
@@ -105,12 +111,34 @@ public class GetClip : MonoBehaviour
             {
                 startObject = currentObject;
                 cable.SetActive(true);
-                cable.GetComponent<LineRenderer>().SetPosition(1, currentObject.transform.position);
+                UpdateCableLine(cableLine, transform.position, startObject.transform.position);
                 IHaveClip = true;
                 clipSound.Play();
             }
 
 
+    }
+
+    private void CreateConnectedCable()
+    {
+        GameObject connectedCable = Instantiate(cable, cable.transform.position, cable.transform.rotation);
+        connectedCable.name = cable.name + " (Connected)";
+        connectedCable.SetActive(true);
+
+        LineRenderer connectedCableLine = connectedCable.GetComponent<LineRenderer>();
+        connectedCableLine.positionCount = cableSegments + 1;
+        UpdateCableLine(connectedCableLine, startObject.transform.position, currentObject.transform.position);
+    }
+
+    private void UpdateCableLine(LineRenderer line, Vector3 start, Vector3 end)
+    {
+        for (int i = 0; i <= cableSegments; i++)
+        {
+            float t = (float)i / cableSegments;
+            Vector3 point = Vector3.Lerp(start, end, t)
+                + Vector3.down * (cableSag * 4f * t * (1f - t));
+            line.SetPosition(i, point);
+        }
     }
 
     private IEnumerator TransitionToNextLevel()
