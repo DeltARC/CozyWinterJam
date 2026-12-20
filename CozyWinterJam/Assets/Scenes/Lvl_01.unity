@@ -2872,35 +2872,35 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 16172098167573381, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -586.1
+      value: -498.09998
       objectReference: {fileID: 0}
     - target: {fileID: 16172098167573381, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 402
+      value: 357
       objectReference: {fileID: 0}
     - target: {fileID: 282876704631303402, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -676
+      value: -588
       objectReference: {fileID: 0}
     - target: {fileID: 282876704631303402, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 402
+      value: 357
       objectReference: {fileID: 0}
     - target: {fileID: 1028206708319387575, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -629
+      value: -541
       objectReference: {fileID: 0}
     - target: {fileID: 1028206708319387575, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 400.75
+      value: 355.75
       objectReference: {fileID: 0}
     - target: {fileID: 1215597587521106492, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -599.39996
+      value: -511.39996
       objectReference: {fileID: 0}
     - target: {fileID: 1215597587521106492, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 406.25
+      value: 361.25
       objectReference: {fileID: 0}
     - target: {fileID: 1954784407367968694, guid: 669070a05946cbb4fa18db1f893c1867, type: 3}
       propertyPath: m_Pivot.x
