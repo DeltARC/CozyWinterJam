@@ -450,7 +450,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
+  m_Sprite: {fileID: 8246684581585120124, guid: a3d1909da15ee7141ad074a8e964f4c5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4352,7 +4352,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
+  m_Sprite: {fileID: 8246684581585120124, guid: a3d1909da15ee7141ad074a8e964f4c5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5935,7 +5935,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
+  m_Sprite: {fileID: 8246684581585120124, guid: a3d1909da15ee7141ad074a8e964f4c5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -10111,7 +10111,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
+  m_Sprite: {fileID: 8246684581585120124, guid: a3d1909da15ee7141ad074a8e964f4c5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -14725,7 +14725,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
+  m_Sprite: {fileID: 8246684581585120124, guid: a3d1909da15ee7141ad074a8e964f4c5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -15096,7 +15096,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1658595421278093804, guid: 4c1e0fc9178488e43b75112c121abd78, type: 3}
+  m_Sprite: {fileID: 8246684581585120124, guid: a3d1909da15ee7141ad074a8e964f4c5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
