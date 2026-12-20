@@ -15,6 +15,7 @@ public class GetClip : MonoBehaviour
     [SerializeField, Min(0f)] private float cableSag = 4f;
     public bool IHaveClip = false;
     [SerializeField] GameObject StreetLamp;
+    [SerializeField] private List<GameObject> lightOnObjects = new List<GameObject>();
     [SerializeField] Sprite stars;
     [SerializeField] Material starMaterial;
     [SerializeField] List<GameObject> StreetRamp;
@@ -81,12 +82,29 @@ public class GetClip : MonoBehaviour
             {
                if (currentObject != null && StreetRamp.Contains(currentObject) && currentObject != startObject)
                 {
+                   int streetRampIndex = StreetRamp.IndexOf(currentObject);
                     CreateConnectedCable();
                     TurnOnStreetLamp();
                     currentObject.GetComponent<SpriteRenderer>().sprite = stars;
                     currentObject.GetComponent<SpriteRenderer>().material = starMaterial;
                     currentObject.GetComponent<CanClip>().IsActivate = true;
-                    StreetRamp.Remove(currentObject.gameObject);
+
+                   if (streetRampIndex < lightOnObjects.Count)
+                   {
+                       GameObject lightOnObject = lightOnObjects[streetRampIndex];
+                       if (lightOnObject != null)
+                           lightOnObject.SetActive(true);
+                       else
+                           Debug.LogError($"Light On Objects element {streetRampIndex} is not assigned.", this);
+
+                       lightOnObjects.RemoveAt(streetRampIndex);
+                   }
+                   else
+                   {
+                       Debug.LogError("Add a Light On Objects entry for each StreetRamp entry, in the same order.", this);
+                   }
+
+                   StreetRamp.RemoveAt(streetRampIndex);
                     twinklingStars.TwinklingStarsCount++;
                     UpdateScoreUI();
                     if (twinklingStars.TwinklingStarsCount >= twinklingStarsQuota && !isLevelTransitioning)
