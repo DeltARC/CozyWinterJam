@@ -1,0 +1,77 @@
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using System.Collections;
+
+public class Transition : MonoBehaviour
+{
+    [SerializeField] private RectTransform traineau;
+    [SerializeField] private Image blackScreen;
+    [SerializeField] private float duration = 1.5f;
+
+    private bool isTransitioning;
+
+    void Start()
+    {
+        traineau.gameObject.SetActive(false);
+        StartCoroutine(FadeIn());
+    }
+
+    public void NextLevel()
+    {
+        if (isTransitioning) return;
+
+        isTransitioning = true;
+        StartCoroutine(Transitionn());
+    }
+
+    IEnumerator Transitionn()
+    {
+        traineau.gameObject.SetActive(true);
+
+        float timer = 0f;
+        Vector2 start = new Vector2(-1300f, 0f);
+        Vector2 end = new Vector2(1300f, 0f);
+
+        Color color = blackScreen.color;
+
+        while (timer < duration)
+        {
+            timer += Time.deltaTime;
+
+            float t = Mathf.Clamp01(timer / duration);
+
+            traineau.anchoredPosition =
+                Vector2.Lerp(start, end, t);
+
+            color.a = t;
+            blackScreen.color = color;
+
+            yield return null;
+        }
+
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+    }
+
+    IEnumerator FadeIn()
+    {
+        float timer = 0f;
+        Color color = blackScreen.color;
+
+        color.a = 1f;
+        blackScreen.color = color;
+
+        while (timer < duration)
+        {
+            timer += Time.deltaTime;
+
+            color.a = Mathf.Lerp(1f, 0f, timer / duration);
+            blackScreen.color = color;
+
+            yield return null;
+        }
+
+        color.a = 0f;
+        blackScreen.color = color;
+    }
+}

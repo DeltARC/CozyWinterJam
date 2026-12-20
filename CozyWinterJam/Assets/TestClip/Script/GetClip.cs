@@ -32,6 +32,7 @@ public class GetClip : MonoBehaviour
     private bool isLevelTransitioning;
     private bool warnedAboutMissingUIManager;
 
+    [SerializeField] Transition canvas;
 
 
     private void Awake()
@@ -114,6 +115,10 @@ public class GetClip : MonoBehaviour
 
     private IEnumerator TransitionToNextLevel()
     {
+        Debug.Log(canvas);
+        canvas.NextLevel();
+        canvas.NextLevel();
+        yield return new WaitForSeconds(3f);
         int activeBuildIndex = SceneManager.GetActiveScene().buildIndex;
         int nextBuildIndex = activeBuildIndex + 1;
 
